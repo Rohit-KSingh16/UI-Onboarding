@@ -1,0 +1,24 @@
+{
+  "title": "Welcome back!",
+  "subtitle": "Login to continue to your account",
+  "heroTitle": "Your Growth. Our Platform",
+  "heroDescription": "IGEN is your all-in-one platform to learn, connect, collaborate and grow",
+  "quote": "Empowering individuals to create impact and inspire change",
+  "features": [
+    {
+      "title": "Learn",
+      "description": "Access curated resources and expert content.",
+      "icon": "/src/assets/icons/learn.png"
+    },
+    {
+      "title": "Connect",
+      "description": "Network with peers and industry leaders.",
+      "icon": "/src/assets/icons/connect.png"
+    },
+    {
+      "title": "Grow",
+      "description": "Build skills and achieve your goals.",
+      "icon": "/src/assets/icons/grow.png"
+    }
+  ]
+}

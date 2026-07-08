@@ -1,0 +1,462 @@
+---
+import "../styles/priority-entities.css";
+
+import logo from "../assets/images/onboarding/igen-logo-blue.png.png";
+import reportIcon from "../assets/images/onboarding/report.png";
+import verifiedIcon from "../assets/images/onboarding/Icon.jpg";
+import searchIcon from "../assets/images/onboarding/search.jpg";
+import notificationIcon from "../assets/images/onboarding/notification.jpg";
+import profileIcon from "../assets/images/onboarding/profile.jpg";
+
+import elonImg from "../assets/images/onboarding/elon.jpg";
+import satyaImg from "../assets/images/onboarding/satya.jpg";
+import sundarImg from "../assets/images/onboarding/sundar.jpg";
+import jensenImg from "../assets/images/onboarding/jensen.jpg";
+
+import openaiImg from "../assets/images/onboarding/openai.jpg";
+import microsoftImg from "../assets/images/onboarding/microsoft.jpg";
+import nvidiaImg from "../assets/images/onboarding/nvidia.jpg";
+import appleImg from "../assets/images/onboarding/apple.jpg";
+
+const entities = [
+  {
+    name: "Elon Musk",
+    role: "CEO, Tesla & SpaceX",
+    image: elonImg.src,
+    verified: true,
+    description:
+      "Global technology leader focused on AI, aerospace innovation, and industrial transformation.",
+    tags: ["AI LEADER", "INNOVATION"],
+  },
+
+  {
+    name: "Satya Nadella",
+    role: "CEO, Microsoft",
+    image: satyaImg.src,
+    verified: true,
+    description:
+      "Driving enterprise AI transformation, cloud infrastructure, and strategic innovation.",
+    tags: ["CLOUD", "ENTERPRISE AI"],
+  },
+
+  {
+    name: "Sundar Pichai",
+    role: "CEO, Google",
+    image: sundarImg.src,
+    verified: true,
+    description:
+      "Overseeing global search, AI research, and ecosystem integration across billions of users.",
+    tags: ["ECOSYSTEM", "AI RESEARCH"],
+  },
+
+  {
+    name: "Jensen Huang",
+    role: "CEO, NVIDIA",
+    image: jensenImg.src,
+    verified: true,
+    description:
+      "Pioneering GPU computing and generative AI hardware shaping the future of global innovation.",
+    tags: ["GPU COMPUTE", "FOUNDER"],
+  },
+
+  {
+    name: "OpenAI",
+    role: "AI Research Organization",
+    image: openaiImg.src,
+    verified: false,
+    description:
+      "Leading the development of safe and beneficial artificial general intelligence through cutting-edge research.",
+    tags: ["AGI RESEARCH", "LLM"],
+  },
+
+  {
+    name: "Microsoft",
+    role: "Technology Corporation",
+    image: microsoftImg.src,
+    verified: false,
+    description:
+      "The world's leading enterprise software company providing cloud, AI, and productivity platforms.",
+    tags: ["AZURE", "S&P 500"],
+  },
+
+  {
+    name: "NVIDIA",
+    role: "AI Infrastructure Company",
+    image: nvidiaImg.src,
+    verified: false,
+    description:
+      "Leading semiconductor and AI computing innovation powering global enterprise intelligence.",
+    tags: ["AI INFRASTRUCTURE", "CHIP LEADER"],
+  },
+
+  {
+    name: "Apple",
+    role: "Technology Company",
+    image: appleImg.src,
+    verified: false,
+    description:
+      "Global leader in consumer electronics, personal computing, and integrated ecosystems.",
+    tags: ["ECOSYSTEM", "CONSUMER TECH"],
+  },
+];
+---
+
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Priority Entities | IGEN</title>
+
+<link
+rel="preconnect"
+href="https://fonts.googleapis.com"
+/>
+
+<link
+rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin
+/>
+
+<link
+href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap"
+rel="stylesheet"
+/>
+
+</head>
+
+<body>
+
+<div class="priority-page">
+
+<!-- HEADER -->
+
+<header class="top-header">
+
+<img src={logo.src} alt="IGEN" class="logo" />
+
+<div class="header-right">
+
+<div class="search-box">
+<img src={searchIcon.src} alt="" />
+<input
+type="text"
+placeholder="Search operational entities..."
+/>
+</div>
+
+<img
+src={notificationIcon.src}
+alt=""
+class="header-icon"
+/>
+
+<img
+src={profileIcon.src}
+alt=""
+class="header-icon"
+/>
+
+</div>
+
+</header>
+
+<!-- STEPPER -->
+
+<section class="stepper">
+
+<div class="step completed">
+<div class="circle">✓</div>
+<span>Login</span>
+</div>
+
+<div class="step-line active"></div>
+
+<div class="step completed">
+<div class="circle">✓</div>
+<span>Signup</span>
+</div>
+
+<div class="step-line active"></div>
+
+<div class="step completed">
+<div class="circle">✓</div>
+<span>Sector Selection</span>
+</div>
+
+<div class="step-line active"></div>
+
+<div class="step completed">
+<div class="circle">✓</div>
+<span>Country Selection</span>
+</div>
+
+<div class="step-line active"></div>
+
+<div class="step active">
+<div class="circle"></div>
+<span>Priority Entities</span>
+</div>
+
+<div class="step-line"></div>
+
+<div class="step">
+<div class="circle"></div>
+<span>Account Setup</span>
+</div>
+
+</section>
+
+<!-- HERO -->
+
+<section class="hero-section">
+
+<div class="hero-left">
+
+<h1>
+Select Priority Intelligence Entities
+</h1>
+
+<p>
+Choose up to 2 high-priority entities to personalize strategic monitoring,
+executive intelligence feeds, influence tracking, and AI-powered
+recommendations.
+</p>
+
+</div>
+
+<div class="hero-right">
+
+<button class="report-btn">
+
+<img
+src={reportIcon.src}
+alt=""
+/>
+
+<span>
+View Sector Intelligence Report
+</span>
+
+</button>
+
+</div>
+
+</section>
+
+<!-- FILTERS -->
+
+<section class="filters">
+
+<div class="tabs">
+
+<button class="active">All</button>
+
+<button>Leaders</button>
+
+<button>SMEs</button>
+
+<button>Companies</button>
+
+<button>CEOs</button>
+
+<button>CTOs</button>
+
+<button>Founders</button>
+
+<button>Employees</button>
+
+</div>
+
+<button class="filter-btn">
+Filter Entities ▼
+</button>
+
+</section>
+
+<h4 class="section-title">
+AVAILABLE PRIORITY ENTITIES
+</h4>
+
+<!-- GRID -->
+
+<section class="entity-grid">
+
+{
+entities.map((entity) => (
+
+<div
+class="entity-card"
+data-entity={entity.name}
+>
+
+<div class="card-top">
+
+  <div class="entity-avatar">
+
+    <img
+      src={entity.image}
+      alt={entity.name}
+      class="entity-image"
+    />
+    {entity.verified &&(
+    <img
+      src={verifiedIcon.src}
+      alt="Verified"
+      class="verified-badge"
+    />
+    )
+    }
+
+  </div>
+
+  <div class="radio"></div>
+
+</div>
+
+<h3>{entity.name}</h3>
+
+<div class="role">
+{entity.role}
+</div>
+
+<p>
+{entity.description}
+</p>
+
+<div class="tags">
+
+{
+entity.tags.map(tag => (
+<span>{tag}</span>
+))
+}
+
+</div>
+
+</div>
+
+))
+}
+
+</section>
+
+<div class="view-all">
+View All Entities
+</div>
+
+<!-- FOOTER -->
+
+<footer class="bottom-bar">
+
+<div class="selection-status">
+
+<span>
+SELECTION STATUS
+</span>
+
+<p id="selectionText">
+Please select 2 entities to continue.
+</p>
+
+</div>
+
+<div class="copyright">
+© 2024 IGEN Intelligence Systems. Terminal Access Restricted.
+</div>
+
+<div class="footer-buttons">
+
+<button
+class="back-btn"
+onclick="window.location.href='/country-selection'"
+>
+BACK
+</button>
+
+<button
+id="continueBtn"
+class="continue-btn"
+disabled
+>
+Continue →
+</button>
+
+</div>
+
+</footer>
+
+</div>
+
+<script>
+
+document.addEventListener("DOMContentLoaded", () => {
+
+const cards =
+document.querySelectorAll(".entity-card");
+
+const continueBtn =
+document.getElementById("continueBtn");
+
+const selectionText =
+document.getElementById("selectionText");
+
+let selectedEntities = [];
+
+cards.forEach(card => {
+
+card.addEventListener("click", () => {
+
+const entity =
+card.dataset.entity;
+
+if(card.classList.contains("selected")){
+
+card.classList.remove("selected");
+
+selectedEntities =
+selectedEntities.filter(
+item => item !== entity
+);
+
+}else{
+
+if(selectedEntities.length >= 2){
+alert("You can select only 2 entities.");
+return;
+}
+
+card.classList.add("selected");
+
+selectedEntities.push(entity);
+
+}
+
+selectionText.textContent =
+`Selected ${selectedEntities.length} / 2 entities`;
+
+continueBtn.disabled =
+selectedEntities.length !== 2;
+
+});
+
+});
+
+continueBtn.addEventListener("click", () => {
+
+localStorage.setItem(
+"selectedEntities",
+JSON.stringify(selectedEntities)
+);
+
+window.location.href =
+"/account-setup";
+
+});
+
+});
+
+</script>
+
+</body>
+</html>

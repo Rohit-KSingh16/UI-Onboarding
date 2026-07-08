@@ -1,0 +1,754 @@
+---
+import "../styles/news.css";
+
+// Images
+import logo from "../assets/images/news/IGEN NEWS - White Background - Rectangle 5.png";
+
+import strategic from "../assets/images/news/strategic.png";
+import semiconductor from "../assets/images/news/semiconductor.png";
+import quantum from "../assets/images/news/quantum.jpg";
+import green from "../assets/images/news/green.png";
+import governance from "../assets/images/news/goverance.png";
+import Vector from "../assets/images/news/Vector.jpg";
+import expert1 from "../assets/images/news/Expert profile1.jpg";
+import expert2 from "../assets/images/news/Expert profile2.jpg";
+import expert3 from "../assets/images/news/Expert profile3.jpg";
+
+import userAvatar from "../assets/images/news/user.jpg";
+
+// Icons
+import icon from "../assets/images/news/Icon.jpg";
+
+import icon1 from "../assets/images/news/Icon-1.jpg";
+import icon2 from "../assets/images/news/Icon-2.jpg";
+import icon3 from "../assets/images/news/Icon-3.jpg";
+import icon4 from "../assets/images/news/Icon-4.jpg";
+import icon5 from "../assets/images/news/Icon-5.jpg";
+import icon6 from "../assets/images/news/Icon-6.jpg";
+import icon7 from "../assets/images/news/Icon-7.jpg";
+import icon8 from "../assets/images/news/Icon-8.jpg";
+import icon9 from "../assets/images/news/Icon-9.jpg";
+import icon10 from "../assets/images/news/Icon-10.jpg";
+import icon11 from "../assets/images/news/Icon-11.jpg";
+import icon12 from "../assets/images/news/Icon-12.jpg";
+import icon13 from "../assets/images/news/Icon-13.jpg";
+import icon14 from "../assets/images/news/Icon-14.jpg";
+import icon15 from "../assets/images/news/Icon-15.jpg";
+import icon16 from "../assets/images/news/Icon-16.jpg";
+import icon17 from "../assets/images/news/Icon-17.jpg";
+import icon18 from "../assets/images/news/Icon-18.jpg";
+import icon19 from "../assets/images/news/Icon-19.jpg";
+import icon20 from "../assets/images/news/Icon-20.jpg";
+
+const sidebarLinks = [
+  {
+    title: "Profile Overview",
+    icon: icon10,
+    active: false,
+  },
+  {
+    title: "My News",
+    icon: icon6,
+    active: true,
+  },
+  {
+    title: "Authority & Recognition",
+    icon: icon2,
+    active: false,
+  },
+  {
+    title: "Events",
+    icon: icon1,
+    active: false,
+  },
+  {
+    title: "Messaging",
+    icon: icon3,
+    active: false,
+  },
+];
+
+const featuredArticles = [
+  {
+    image: strategic,
+    tag: "PREDICTIVE MODELING",
+    premium: true,
+    readTime: "5 min read",
+    title:
+      "Strategic Deployment of Large Language Models in FinTech",
+    description:
+      "Analyzing the shift from general-purpose AI to domain-specific solutions.",
+  },
+  {
+    image: semiconductor,
+    tag: "MARKET ANALYSIS",
+    premium: false,
+    readTime: "8 min read",
+    title:
+      "Semiconductor Supply Chain Resiliency: A 2024 Outlook",
+    description:
+      "Recent geopolitical shifts are forcing a re-evaluation of global supply chains.",
+  },
+];
+
+const secondaryArticles = [
+  {
+    image: green,
+    tag: "MARKET INTELLIGENCE",
+    title:
+      "Green Energy Arbitrage: Identifying Emerging Arbitrage Windows",
+    readTime: "12 min read",
+  },
+  {
+    image: governance,
+    tag: "AI ETHICS",
+    title:
+      "Governance Frameworks for Autonomous Decision Systems",
+    readTime: "6 min read",
+  },
+];
+
+const breakingNews = [
+  {
+    time: "2 MINS AGO",
+    highlight: true,
+    title:
+      "Major central bank signals potential rate cut by Q4...",
+  },
+  {
+    time: "15 MINS AGO",
+    highlight: false,
+    title:
+      "Tech conglomerate announces merger with AI startup...",
+  },
+  {
+    time: "40 MINS AGO",
+    highlight: false,
+    title:
+      "New trade regulation passed in EU affecting data sovereignty...",
+  },
+];
+
+const topics = [
+  "#GenerativeAI",
+  "#CyberResilience",
+  "#ESG",
+  "#Web3Architecture",
+  "#CloudMigration",
+  "#SupplyChain",
+];
+
+const experts = [
+  {
+    image: expert1,
+    name: "Dr. Sarah Chen",
+    role: "Lead AI Researcher",
+    
+  },
+  {
+    image: expert2,
+    name: "Marcus Thorne",
+    role: "Macro Strategy Head",
+  },
+  {
+    image: expert3,
+    name: "Elena Rodriguez",
+    role: "Energy Markets SME",
+  },
+];
+---
+
+<div class="news-page">
+
+  <header class="top-navbar">
+
+    <div class="navbar-left">
+
+      <img
+        src={logo.src}
+        alt="IGEN"
+        class="logo"
+      />
+
+      <nav class="top-nav-links">
+        <a href="#">Dashboard</a>
+
+        <a href="#" class="active">
+          Intelligence Hub
+        </a>
+
+        <a href="#">Strategy</a>
+      </nav>
+
+    </div>
+
+    <div class="navbar-right">
+
+      <div class="top-search">
+        <img src={icon7.src} alt="" />
+        <input
+          type="text"
+          placeholder="Search insights..."
+        />
+      </div>
+
+      <button class="icon-button">
+        <img src={icon.src} alt="" />
+      </button>
+
+      <img
+        src={userAvatar.src}
+        alt="User"
+        class="user-avatar"
+      />
+
+    </div>
+
+  </header>
+
+  <div class="news-layout">
+
+    <aside class="sidebar">
+
+      <div class="sidebar-user">
+
+        <div class="sidebar-user-icon">
+          <img src={icon4.src} alt="" />
+        </div>
+
+        <div>
+          <h3>Enterprise Admin</h3>
+          <p>Premium Tier</p>
+        </div>
+
+      </div>
+
+      <nav class="sidebar-nav">
+
+        {
+          sidebarLinks.map((link) => (
+            <a
+              href="#"
+              class={`sidebar-link ${
+                link.active ? "active" : ""
+              }`}
+            >
+              <img
+                src={link.icon.src}
+                alt={link.title}
+              />
+
+              <span>{link.title}</span>
+            </a>
+          ))
+        }
+
+      </nav>
+      <div class="system-status-card">
+
+        <span class="status-label">
+          SYSTEM STATUS
+        </span>
+
+        <div class="status-row">
+          <span class="status-dot"></span>
+          <span>AI Engine Online</span>
+        </div>
+
+        <button class="initialize-btn">
+          Initialize Dashboard
+        </button>
+
+      </div>
+
+    </aside>
+
+    <main class="news-main">
+     <div class="content-wrapper">
+
+      <section class="page-header">
+
+        <h1>
+          My News Intelligence Hub
+        </h1>
+
+        <p>
+          Monitor personalized intelligence feeds,
+          strategic reports, and industry
+          developments.
+        </p>
+
+      </section>
+
+      <section class="filter-card">
+
+        <div class="filter-top">
+
+          <div class="ai-feed-toggle">
+
+            <span>
+              AI <br />
+              FEED
+            </span>
+
+            <button
+              class="toggle-switch active"
+            >
+              <span></span>
+            </button>
+
+          </div>
+
+          <div class="filter-divider"></div>
+
+          <div class="filter-actions">
+
+            <button class="filter-btn">
+              Sector: All
+              <img
+                src={Vector.src}
+                alt=""
+              />
+            </button>
+
+            <button class="filter-btn">
+              Country: Global
+              <img
+                src={Vector.src}
+                alt=""
+              />
+            </button>
+
+            <button class="filter-btn">
+              Premium Reports
+              <img
+                src={Vector.src}
+                alt=""
+              />
+            </button>
+
+          </div>
+
+        </div>
+
+        <div class="news-search">
+
+          <img
+            src={icon7.src}
+            alt=""
+          />
+
+          <input
+            type="text"
+            placeholder="Search articles..."
+          />
+
+        </div>
+
+      </section>
+
+      <section class="featured-grid">
+
+        {
+          featuredArticles.map(
+            (article) => (
+              <article
+                class="featured-card"
+              >
+
+                <div class="card-image">
+
+                  <img
+                    src={article.image.src}
+                    alt={article.title}
+                  />
+
+                  <span class="card-tag">
+                    {article.tag}
+                  </span>
+
+                  {
+                    article.premium && (
+                      <span class="premium-tag">
+                        PREMIUM
+                      </span>
+                    )
+                  }
+
+                </div>
+
+                <div class="card-body">
+
+                  <div class="card-meta">
+
+                    <div class="read-time">
+
+                      <img
+                        src={icon18.src}
+                        alt=""
+                      />
+
+                      <span>
+                        {article.readTime}
+                      </span>
+
+                    </div>
+
+                    <div class="card-actions">
+
+                      <img
+                        src={icon15.src}
+                        alt=""
+                      />
+
+                      <img
+                        src={icon14.src}
+                        alt=""
+                      />
+
+                    </div>
+
+                  </div>
+
+                  <h3>
+                    {article.title}
+                  </h3>
+
+                  <p>
+                    {article.description}
+                  </p>
+
+                  <button class="summary-btn">
+
+                    <img
+                      src={icon9.src}
+                      alt=""
+                    />
+
+                    AI Summary
+
+                  </button>
+
+                </div>
+
+              </article>
+            )
+          )
+        }
+
+      </section>
+
+      <section class="sme-card">
+
+        <div class="sme-image">
+
+          <img
+            src={quantum.src}
+            alt="Quantum"
+          />
+
+        </div>
+
+        <div class="sme-content">
+
+          <div class="sme-badge">
+
+            <img
+              src={icon12.src}
+              alt=""
+            />
+
+            SME RECOMMENDED
+
+          </div>
+
+          <h2>
+            Quantum Computing
+            Readiness:
+            Beyond the Hype
+          </h2>
+
+          <p>
+            A critical technical briefing
+            by our subject matter experts
+            on the practical implementation
+            of quantum-resistant cryptography
+            within current infrastructure.
+          </p>
+
+          <div class="sme-actions">
+
+            <button
+              class="read-report-btn"
+            >
+              Read Report
+            </button>
+
+            <button
+              class="save-strategy-btn"
+            >
+              Save to Strategy
+            </button>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <section class="bottom-news-grid">
+
+        {
+          secondaryArticles.map(
+            (article) => (
+              <article
+                class="small-news-card"
+              >
+
+                <div class="small-image">
+
+                  <img
+                    src={article.image.src}
+                    alt={article.title}
+                  />
+
+                  <span class="card-tag secondary">
+                    {article.tag}
+                  </span>
+
+                </div>
+
+                <div class="small-content">
+
+                  <h3>
+                    {article.title}
+                  </h3>
+
+                  <div class="small-footer">
+
+                    <span>
+                      {article.readTime}
+                    </span>
+
+                    <button
+                      class="summary-pill"
+                    >
+
+                      <img
+                        src={icon5.src}
+                        alt=""
+                      />
+
+                      Summary
+
+                    </button>
+
+                  </div>
+
+                </div>
+
+              </article>
+            )
+          )
+        }
+
+      </section>   
+      </div> 
+    </main>
+
+    <aside class="right-sidebar">
+
+      <section class="widget-card">
+
+        <div class="widget-header">
+
+          <h2>
+            Breaking News
+          </h2>
+
+          <span class="live-dot"></span>
+
+        </div>
+
+        <div class="breaking-news-list">
+
+          {
+            breakingNews.map(
+              (news) => (
+                <article
+                  class="breaking-item"
+                >
+
+                  <span
+                    class={`news-time ${
+                      news.highlight
+                        ? "highlight"
+                        : ""
+                    }`}
+                  >
+                    {news.time}
+                  </span>
+
+                  <h4>
+                    {news.title}
+                  </h4>
+
+                </article>
+              )
+            )
+          }
+
+        </div>
+
+        <button class="view-all-btn">
+          View All News
+        </button>
+
+      </section>
+
+      <section class="widget-card">
+
+        <h2>
+          Trending Topics
+        </h2>
+
+        <div class="topics-wrapper">
+
+          {
+            topics.map(
+              (topic) => (
+                <button
+                  class="topic-pill"
+                >
+                  {topic}
+                </button>
+              )
+            )
+          }
+
+        </div>
+
+      </section>
+
+      <section class="widget-card">
+
+        <h2>
+          Recommended Experts
+        </h2>
+
+        <div class="experts-list">
+
+          {
+            experts.map(
+              (expert) => (
+                <article
+                  class="expert-item"
+                >
+
+                  <img
+                    src={expert.image.src}
+                    alt={expert.name}
+                    class="expert-avatar"
+                  />
+
+                  <div class="expert-info">
+
+                    <h4>
+                      {expert.name}
+                    </h4>
+
+                    <span>
+                      {expert.role}
+                    </span>
+
+                  </div>
+
+                  <button
+                    class="expert-action"
+                  >
+                    <img
+                      src={icon13.src}
+                      alt=""
+                    />
+                  </button>
+
+                </article>
+              )
+            )
+          }
+
+        </div>
+
+      </section>
+
+      <section class="upgrade-card">
+
+        <h2>
+          Upgrade To Strategic Access
+        </h2>
+
+        <ul>
+
+          <li>
+            Advanced intelligence feeds
+          </li>
+
+          <li>
+            Global analytics dashboard
+          </li>
+
+          <li>
+            Unlimited entity tracking
+          </li>
+
+        </ul>
+
+        <button
+          class="upgrade-btn"
+        >
+
+          Upgrade Access
+
+          <img
+            src={icon11.src}
+            alt=""
+          />
+
+        </button>
+
+      </section>
+
+    </aside>
+
+  </div>
+
+  <footer class="news-footer">
+
+    <div class="footer-left">
+      © 2024 Executive Intelligence.
+      All rights reserved.
+    </div>
+
+    <div class="footer-links">
+
+      <a href="#">
+        Legal
+      </a>
+
+      <a href="#">
+        Privacy Policy
+      </a>
+
+      <a href="#">
+        System Status
+      </a>
+
+      <a href="#">
+        Terms of Service
+      </a>
+
+    </div>
+
+  </footer>
+
+</div>        

@@ -1,0 +1,709 @@
+---
+import '../styles/event.css';
+
+import logo from '../assets/images/event/IGEN NEWS - White Background - Rectangle 5.png';
+
+import userProfile from '../assets/images/event/User profile photo.png';
+import icon33 from '../assets/images/event/Icon-33.jpg';
+import heroBanner from '../assets/images/event/Tech Summit Stage.png';
+import icon from '../assets/images/event/Icon.jpg';
+import icon3 from '../assets/images/event/Icon-3.png';
+import icon111 from '../assets/images/event/Icon-111.jpg';
+import icon222 from '../assets/images/event/Icon-222.png';
+import icon7 from '../assets/images/event/Icon-7.png';
+import icon11 from '../assets/images/event/Icon-11.png';
+import icon16 from '../assets/images/event/Icon-16.jpg';
+import icon19 from '../assets/images/event/Icon-19.jpg';
+import icon20 from '../assets/images/event/Icon-20.jpg';
+import icon25 from '../assets/images/event/Icon-25.png';
+import icon21 from '../assets/images/event/Icon-21.png';
+import icon212 from '../assets/images/event/Icon-212.jpg';
+import eventBanner from '../assets/images/event/Event Banner.png';
+import eventBanner1 from '../assets/images/event/Event Banner-1.png';
+import eventBanner2 from '../assets/images/event/Event Banner-2.png';
+import eventBanner3 from '../assets/images/event/Event Banner-3.png';
+
+import speaker1 from '../assets/images/event/Speaker 1.png';
+import speaker2 from '../assets/images/event/Speaker 2.png';
+import speaker3 from '../assets/images/event/Speaker 3.png';
+
+import peer1 from '../assets/images/event/Peer 1.png';
+import peer2 from '../assets/images/event/Peer 2.png';
+---
+
+<div class="events-layout">
+
+  <!-- SIDEBAR -->
+
+  <aside class="events-sidebar">
+
+    <div class="sidebar-top">
+
+      <div class="enterprise-card">
+
+        <div class="enterprise-icon">
+          <img src={icon3.src} alt="" />
+        </div>
+
+        <div>
+
+          <h3>Enterprise Admin</h3>
+
+          <span>Premium Tier</span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <nav class="sidebar-nav">
+
+      <a href="#" class="sidebar-link">
+        <img src={icon11.src} alt="" />
+        <span>Profile Overview</span>
+      </a>
+
+      <a href="#" class="sidebar-link">
+        <img src={icon21.src} alt="" />
+        <span>My News</span>
+      </a>
+
+      <a href="#" class="sidebar-link">
+        <img src={icon7.src} alt="" />
+        <span>Authority & Recognition</span>
+      </a>
+
+      <a href="#" class="sidebar-link active">
+        <img src={icon33.src} alt="" />
+        <span>Events</span>
+      </a>
+
+      <a href="#" class="sidebar-link">
+        <img src={icon212.src} alt="" />
+        <span>Messaging</span>
+      </a>
+
+    </nav>
+
+  </aside>
+
+  <!-- CONTENT -->
+
+  <div class="events-content">
+
+    <!-- HEADER -->
+
+    <header class="events-header">
+
+      <div class="header-left">
+
+        <img
+          src={logo.src}
+          alt="IGEN"
+          class="header-logo"
+        />
+
+      </div>
+
+      <div class="header-right">
+
+        <div class="search-box">
+
+          <img src={icon.src} alt="" />
+
+          <input
+            type="text"
+            placeholder="Search insights..."
+          />
+
+        </div>
+
+        <button class="notification-btn">
+
+          <img src={icon19.src} alt="" />
+
+        </button>
+
+        <img
+          src={userProfile.src}
+          alt=""
+          class="profile-avatar"
+        />
+
+      </div>
+
+    </header>
+
+    <!-- BODY -->
+
+    <div class="events-body">
+
+      <!-- TITLE -->
+
+      <section class="events-hero-header">
+
+        <div class="hero-heading">
+
+          <h1>
+            Strategic Events & Networking
+          </h1>
+
+          <p>
+            Discover executive conferences,
+            webinars, networking sessions,
+            and AI-powered event recommendations.
+          </p>
+
+        </div>
+
+        <button class="reminder-btn">
+
+          <img src={icon33.src} alt="" />
+
+          <span>
+            Create
+            Reminder
+          </span>
+
+        </button>
+
+      </section>
+
+      <!-- HERO BANNER -->
+
+      <section class="hero-banner">
+
+        <img
+          src={heroBanner.src}
+          alt=""
+          class="hero-bg"
+        />
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+          <div class="vip-tag">
+
+            VIP SELECTION
+
+          </div>
+
+          <h2>
+            Global AI Infrastructure
+            Summit 2026
+          </h2>
+
+          <p>
+            Executive leaders discuss the
+            intersection of AI regulation,
+            distributed cloud infrastructure,
+            and global sovereign computing
+            models.
+          </p>
+
+          <div class="hero-meta">
+
+            <div class="hero-speakers">
+
+              <span>
+                24 Speaker Sessions
+              </span>
+
+            </div>
+
+            <div class="meta-divider"></div>
+
+            <div class="hero-location">
+
+              Geneva, Switzerland
+
+            </div>
+
+          </div>
+
+          <button class="join-btn">
+
+            Join Event ->
+
+          </button>
+
+        </div>
+
+      </section>
+
+      <!-- FILTERS -->
+
+      <section class="event-filters">
+
+        <button class="filter-btn active">
+          All Events
+        </button>
+
+        <button class="filter-btn">
+          Conferences
+        </button>
+
+        <button class="filter-btn">
+          Webinars
+        </button>
+
+        <button class="filter-btn">
+          Roundtables
+        </button>
+
+        <button class="filter-btn">
+          Networking Sessions
+        </button>
+
+      </section>
+     <section class="events-dashboard">
+
+  <div class="events-grid">
+
+    <!-- CARD 1 -->
+
+    <article class="event-card featured-card active-card">
+
+      <div class="card-image-wrap">
+
+        <img src={eventBanner3.src} class="event-image" alt="" />
+
+        <span class="card-badge vip">
+          VIP
+        </span>
+
+      </div>
+
+      <div class="card-content">
+
+        <h3>Global AI Strategy Summit</h3>
+
+        <div class="card-meta">
+          <p>Oct 24, 2024 . 09:00 AM</p>
+          <p>Zurich Innovation Hub, CH</p>
+        </div>
+
+        <div class="card-speakers">
+
+          <div class="speaker-stack">
+
+            <img src={speaker1.src} alt="" />
+            <img src={speaker2.src} alt="" />
+
+          </div>
+
+          <span>+4 Speakers</span>
+
+        </div>
+
+        <button class="registered-btn">
+          Registered
+        </button>
+
+      </div>
+
+    </article>
+
+    <!-- CARD 2 -->
+
+    <article class="event-card">
+
+      <div class="card-image-wrap">
+
+        <img src={eventBanner2.src} class="event-image" alt="" />
+
+        <span class="card-badge networking">
+          NETWORKING
+        </span>
+
+      </div>
+
+      <div class="card-content">
+
+        <h3>Venture Capital Roundtable</h3>
+
+        <div class="card-meta">
+          <p>Nov 12, 2024 . 06:30 PM</p>
+          <p>Digital Twin Metaverse Hub</p>
+        </div>
+
+        <div class="card-speakers">
+
+          <img
+            src={speaker2.src}
+            class="host-avatar"
+            alt=""
+          />
+
+          <span>
+            Host: Sarah Jenkins
+          </span>
+
+        </div>
+
+        <button class="register-btn">
+          Register Now
+        </button>
+
+      </div>
+
+    </article>
+
+    <!-- CARD 3 -->
+
+    <article class="event-card">
+
+      <div class="card-image-wrap">
+
+        <img src={eventBanner1.src} class="event-image" alt="" />
+
+        <span class="card-badge vip">
+          VIP
+        </span>
+
+      </div>
+
+      <div class="card-content">
+
+        <h3>Advanced Robotics Expo</h3>
+
+        <div class="card-meta">
+          <p>Dec 05, 2024 . 10:00 AM</p>
+          <p>London ExCeL Center, UK</p>
+        </div>
+
+        <div class="card-speakers">
+
+          <img
+            src={speaker3.src}
+            class="host-avatar"
+            alt=""
+          />
+
+          <span>
+            +12 Speakers
+          </span>
+
+        </div>
+
+        <button class="register-btn">
+          Register Now
+        </button>
+
+      </div>
+
+    </article>
+
+    <!-- CARD 4 -->
+
+    <article class="event-card">
+
+      <div class="card-image-wrap">
+
+        <img src={eventBanner.src} class="event-image" alt="" />
+
+        <span class="card-badge webinar">
+          WEBINAR
+        </span>
+
+      </div>
+
+      <div class="card-content">
+
+        <h3>The Future of Remote Work</h3>
+
+        <div class="card-meta">
+          <p>Jan 15, 2025 . 03:00 PM</p>
+          <p>Global Stream . Zoom</p>
+        </div>
+
+        <div class="card-speakers">
+
+          <img
+            src={speaker1.src}
+            class="host-avatar"
+            alt=""
+          />
+
+          <span>
+            Speaker: Leo Grant
+          </span>
+
+        </div>
+
+        <button class="register-btn">
+          Register Now
+        </button>
+
+      </div>
+
+    </article>
+
+  </div>
+
+  <!-- RIGHT SIDEBAR -->
+
+  <aside class="events-sidepanel">
+
+    <!-- CALENDAR -->
+
+    <div class="calendar-card">
+
+      <h3>March 2026</h3>
+
+      <div class="calendar-grid">
+        <span class="weekday">M</span>
+<span class="weekday">T</span>
+<span class="weekday">W</span>
+<span class="weekday">T</span>
+<span class="weekday">F</span>
+<span class="weekday">S</span>
+<span class="weekday">S</span>
+        <span>24</span>
+        <span>25</span>
+        <span>26</span>
+        <span>27</span>
+        <span>28</span>
+
+        <span>1</span>
+        <span>2</span>
+
+        <span>3</span>
+        <span>4</span>
+        <span>5</span>
+
+        <span>6</span>
+        <span>7</span>
+        <span>8</span>
+
+        <span>9</span>
+        <span>10</span>
+        <span>11</span>
+
+        <span class="selected-day">
+          12
+        </span>
+
+        <span>13</span>
+        <span>14</span>
+        <span>15</span>
+
+        <span class="orange-day">
+          16
+        </span>
+
+      </div>
+
+    </div>
+
+<!-- MATCHMAKING -->
+
+<div class="matchmaking-card">
+
+  <div class="matchmaking-header">
+
+    <div class="matchmaking-icon-circle">
+      <img
+        src={icon25.src}
+        alt=""
+        class="matchmaking-icon"
+      />
+    </div>
+
+    <h4 class="matchmaking-title">
+      AI Matchmaking
+    </h4>
+
+  </div>
+
+  <p class="matchmaking-desc">
+    Based on your "Global AI Strategy Summit"
+    registration, we suggest connecting with:
+  </p>
+
+  <div class="peer">
+
+    <img src={peer1.src} alt="" />
+
+    <div class="peer-content">
+
+      <div class="peer-details">
+
+        <strong>
+          Dr. Elena Rostova
+        </strong>
+
+        <span>
+          ML Ethics Director
+        </span>
+
+      </div>
+
+      <img
+        src={icon16.src}
+        alt=""
+        class="add-friend-icon"
+      />
+
+    </div>
+
+  </div>
+
+  <div class="peer">
+
+    <img src={peer2.src} alt="" />
+
+    <div class="peer-content">
+
+      <div class="peer-details">
+
+        <strong>
+          Marcus Thorne
+        </strong>
+
+        <span>
+          Cloud Infrastructure Lead
+        </span>
+
+      </div>
+
+      <img
+        src={icon16.src}
+        alt=""
+        class="add-friend-icon"
+      />
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- MY SCHEDULE -->
+
+<div class="schedule-card">
+
+  <h4>My Schedule</h4>
+
+  <div class="schedule-item">
+
+    <div class="schedule-date">
+
+      <span class="month">
+        OCT
+      </span>
+
+      <span class="day">
+        24
+      </span>
+
+    </div>
+
+    <div class="schedule-info">
+
+      <h5>
+        Global AI Strategy...
+      </h5>
+
+      <p>
+        Zurich Innovation Hub
+      </p>
+
+    </div>
+
+  </div>
+
+  <div class="schedule-item faded">
+
+    <div class="schedule-date">
+
+      <span class="month">
+        NOV
+      </span>
+
+      <span class="day">
+        02
+      </span>
+
+    </div>
+
+    <div class="schedule-info">
+
+      <h5>
+        Board Review Q4
+      </h5>
+
+      <p>
+        Executive Boardroom 4
+      </p>
+
+    </div>
+
+  </div>
+
+  <button class="view-events-btn">
+    View All Events
+  </button>
+
+</div>
+
+<!-- CALENDAR LINKED -->
+
+<div class="calendar-linked">
+
+  <div>
+
+    <h4>
+      Calendar Linked
+    </h4>
+
+    <p>
+      Synced with Outlook & GCal
+    </p>
+
+  </div>
+
+  <div class="sync-circle">
+
+  <img
+    src={icon222.src}
+    alt="sync"
+    class="sync-icon"
+  />
+
+</div>
+
+</div>
+  </aside>
+
+</section>
+
+    </div>
+
+  </div>
+
+</div>
+<footer class="events-footer">
+
+  <div class="footer-left">
+
+    © 2024 IGEN Intelligence Systems.
+    Strategic Access Environment.
+
+  </div>
+
+  <div class="footer-actions">
+
+    <button class="cancel-btn">
+      Cancel Operation
+    </button>
+
+    <button class="join-footer-btn">
+      Join Event ->
+    </button>
+
+  </div>
+
+</footer>

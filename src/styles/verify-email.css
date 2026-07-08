@@ -1,0 +1,281 @@
+/*==========================================================
+VERIFY EMAIL PAGE
+==========================================================*/
+
+.verify-wrapper{
+    width:100%;
+    max-width:620px;
+    margin:0 auto;
+    margin-top:-20px;
+}
+
+/*================ BACK =================*/
+
+.back-button{
+    display:flex;
+    align-items:center;
+    gap:8px;
+
+    width:max-content;
+
+    color:#525252;
+
+    font-family:"DM Sans",sans-serif;
+    font-size:14px;
+    font-weight:400;
+
+    margin-left:-50px;
+
+    margin-top:-2px;
+
+    margin-bottom:26px;
+
+    text-decoration:none; 
+}
+
+.back-button img{
+    width:20px;
+    height:20px;
+}
+
+/*================ STEPPER =================*/
+
+.register-stepper{
+    display:flex;
+    align-items:flex-start;
+    justify-content:center;
+    margin-bottom:18px;
+}
+
+.step{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    width:84px;
+}
+
+.step-circle{
+    width:32px;
+    height:32px;
+    border-radius:50%;
+    border:1.5px solid #9CA3AF;
+    background:#fff;
+    color:#111827;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:14px;
+    font-weight:700;
+}
+
+.step-circle.completed{
+    background:#EA580C;
+    border:none;
+}
+
+.step-circle.completed img{
+    width:16px;
+    height:16px;
+}
+
+.step-circle.active{
+    background:#EA580C;
+    color:#fff;
+    border:4px solid #FFEDD5;
+}
+
+.step span{
+    margin-top:12px;
+    font-size:12px;
+    color:#525252;
+    font-weight:500;
+    text-align:center;
+}
+
+.step.active span{
+    color:#E86100;
+}
+
+.step-line{
+    width:88px;
+    height:3px;
+    background:#D9D9D9;
+    margin-top:14px;
+}
+
+.step-line.active{
+    background:#EA580C;
+}
+
+/*================ HEADER =================*/
+
+.verify-header{
+    text-align:center;
+    margin-bottom:18px;
+}
+
+.verify-header h1{
+    font-family:"DM Sans",sans-serif;
+    font-size:24px;
+    font-weight:700;
+    line-height:30px;
+    color:#111827;
+    margin-bottom:12px;
+}
+
+.verify-header p{
+    font-family:"DM Sans",sans-serif;
+    font-size:14px;
+    color:#4B5563;
+    line-height:22px;
+}
+
+.verify-header h3{
+    margin-top:6px;
+    font-family:"DM Sans",sans-serif;
+    font-size:15px;
+    color:#EA580C;
+    font-weight:700;
+}
+
+/*================ OTP =================*/
+
+.otp-wrapper{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:28px;
+}
+
+.otp-wrapper input{
+    width:50px;
+    height:58px;
+    border-radius:12px;
+    border:2px solid #E5E7EB;
+    text-align:center;
+    font-size:24px;
+    font-weight:700;
+    outline:none;
+    transition:.25s;
+}
+
+.otp-wrapper input:first-child{
+    border-color:#EA580C;
+}
+
+.otp-wrapper input:focus{
+    border-color:#EA580C;
+}
+
+/*================ TIMER =================*/
+
+.timer-row{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:6px;
+    margin-bottom:18px;
+}
+
+.timer-row img{
+    width:16px;
+    height:16px;
+}
+
+.timer-row span{
+    color:#374151;
+    font-size:14px;
+    font-weight:500;
+}
+
+.timer-row strong{
+    color:#EA580C;
+    font-size:14px;
+    font-weight:600;
+}
+
+/*================ DIVIDER =================*/
+
+.verify-divider{
+    display:flex;
+    align-items:center;
+    margin-bottom:18px;
+}
+
+.verify-divider span{
+    flex:1;
+    height:1px;
+    background:#E5E7EB;
+}
+
+.verify-divider p{
+    margin:0 14px;
+    font-family:"DM Sans",sans-serif;
+    color:#4B5563;
+    font-size:14px;
+    font-weight:500;
+    white-space:nowrap;
+}
+
+/*================ RESEND =================*/
+
+.resend-btn{
+    display:block;
+    margin:0 auto 28px;
+    
+    background:none;
+    border:none;
+
+    font-family:"DM Sans",sans-serif;
+    color:#EA580C;
+
+    font-size:16px;
+    font-weight:700;
+
+    cursor:pointer;
+}
+
+/*================ VERIFY BUTTON =================*/
+
+.verify-btn{
+    width:100%;
+    height:50px;
+    border:none;
+    border-radius:12px;
+    background:#EA580C;
+    color:#fff;
+    font-size:16px;
+    font-weight:700;
+    cursor:pointer;
+    box-shadow:
+         0 8px 18px rgba(234,88,12,.18);
+    margin-bottom:22px;
+}
+
+/*================ CHANGE EMAIL =================*/
+
+.change-email-btn{
+     width:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    gap:8px;
+
+    border:none;
+    background:none;
+
+    color:#EA580C;
+
+    font-family:"DM Sans",sans-serif;
+    font-size:15px;
+    font-weight:700;
+
+    cursor:pointer;
+}
+
+.change-email-btn img{
+    width:16px;
+    height:16px;
+}

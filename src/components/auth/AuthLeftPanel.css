@@ -1,0 +1,247 @@
+/* =========================================================
+   AUTH LEFT PANEL
+   ========================================================= */
+
+.auth-left-panel {
+  position: relative;
+  width: 503px;
+  min-width: 503px;
+  height: 737px;
+  border-radius: 24px;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: #000;
+}
+
+/* ===========================
+   BACKGROUND IMAGE
+=========================== */
+
+.auth-bg {
+  position: absolute;
+  left: -68px;
+  top: -15px;
+
+  width: 571px;
+  height: 767px;
+
+  object-fit: cover;
+}
+
+/* ===========================
+   OVERLAY
+=========================== */
+
+.auth-overlay {
+  position: absolute;
+  left: -13px;
+  top: -15px;
+
+  width: 516px;
+  height: 767px;
+
+  border-radius: 24px;
+
+  background: linear-gradient(
+    180deg,
+    rgba(232, 97, 0, 0.78) 0%,
+    rgba(36, 15, 42, 0.78) 27%,
+    rgba(11, 4, 48, 0.78) 54%,
+    rgba(0, 0, 51, 0.82) 100%
+  );
+}
+
+/* ===========================
+   CONTENT
+=========================== */
+
+.auth-content {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 35px 50px 42px;
+
+  color: #fff;
+
+  box-sizing: border-box;
+}
+
+/* ===========================
+   LOGO
+=========================== */
+
+.auth-logo {
+  width: 155px;
+  height: auto;
+}
+
+/* ===========================
+   TITLE
+=========================== */
+
+.auth-content h1 {
+  margin: 52px 0 0;
+
+  width: 286px;
+
+  font-family: "DM Serif Display", serif;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 46px;
+
+  color: #fff;
+}
+
+/* ===========================
+   DESCRIPTION
+=========================== */
+
+.hero-text {
+  margin-top: 18px;
+
+  width: 398px;
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 34px;
+
+  color: #fff;
+}
+
+/* ===========================
+   FEATURES
+=========================== */
+
+.feature-list {
+  margin-top: 34px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 26px;
+}
+
+.feature {
+  display: flex;
+  align-items: flex-start;
+
+  gap: 14px;
+}
+
+/* ===========================
+   FEATURE ICON
+=========================== */
+
+.feature-icon {
+  width: 50px;
+  height: 50px;
+
+  border-radius: 50%;
+
+  background: rgba(17, 24, 39, 0.45);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+}
+
+.feature-icon img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+/* ===========================
+   FEATURE TEXT
+=========================== */
+
+.feature-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.feature-content h3 {
+  margin: 0;
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 26px;
+
+  color: #ffffff;
+}
+
+.feature-content p {
+  margin: 4px 0 0;
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 18px;
+
+  color: #ffffff;
+}
+
+/* ===========================
+   BOTTOM QUOTE
+=========================== */
+
+.bottom-text {
+  margin-top: auto;
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 17px;
+  font-style: italic;
+  font-weight: 800;
+  line-height: 26px;
+
+  color: #ffffff;
+
+  max-width: 360px;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 1200px) {
+
+  .auth-left-panel{
+      width:430px;
+      min-width:430px;
+      height:700px;
+  }
+
+  .auth-bg{
+      left:-55px;
+      width:520px;
+      height:720px;
+  }
+
+  .auth-overlay{
+      width:430px;
+      height:700px;
+      left:0;
+      top:0;
+  }
+
+  .hero-text{
+      width:330px;
+  }
+
+}
+
+@media (max-width:992px){
+
+  .auth-left-panel{
+      display:none;
+  }
+
+}

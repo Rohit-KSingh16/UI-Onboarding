@@ -1,0 +1,111 @@
+---
+import "./AuthLeftPanel.css";
+
+import authBg from "../../assets/images/auth/auth-bg.png.png";
+import whiteLogo from "../../assets/images/auth/igen-logo-white.png.png";
+
+import learnIcon from "../../assets/icons/learn.png";
+import connectIcon from "../../assets/icons/connect.png";
+import growIcon from "../../assets/icons/grow.png";
+
+const features = [
+  {
+    title: "Learn",
+    description: "Access curated resources\nand expert content.",
+    icon: learnIcon.src,
+  },
+  {
+    title: "Connect",
+    description: "Network with peers\nand industry leaders.",
+    icon: connectIcon.src,
+  },
+  {
+    title: "Grow",
+    description: "Build skills and achieve\nyour goals.",
+    icon: growIcon.src,
+  },
+];
+---
+
+<section class="auth-left-panel">
+
+    <img
+        src={authBg.src}
+        alt="Background"
+        class="auth-bg"
+    />
+
+    <div class="auth-overlay"></div>
+
+    <div class="auth-content">
+
+        <img
+            src={whiteLogo.src}
+            alt="IGEN"
+            class="auth-logo"
+        />
+
+        <h1>
+            Your Growth.
+            <br />
+            Our Platform
+        </h1>
+
+        <p class="hero-text">
+            IGEN is your all-in-one platform to learn,
+            connect, collaborate and grow
+        </p>
+
+        <div class="feature-list">
+
+            {
+                features.map((feature) => (
+
+                    <div class="feature">
+
+                        <div class="feature-icon">
+
+                            <img
+                                src={feature.icon}
+                                alt={feature.title}
+                            />
+
+                        </div>
+
+                        <div class="feature-content">
+
+                            <h3>{feature.title}</h3>
+
+                            <p>
+
+                                {
+                                    feature.description
+                                        .split("\n")
+                                        .map((line) => (
+                                            <>
+                                                {line}
+                                                <br />
+                                            </>
+                                        ))
+                                }
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                ))
+            }
+
+        </div>
+
+        <p class="bottom-text">
+            Empowering individuals to create impact
+            <br />
+            and inspire change
+        </p>
+
+    </div>
+
+</section>

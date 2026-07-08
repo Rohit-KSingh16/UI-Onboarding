@@ -1,0 +1,428 @@
+/* ==========================================================
+   AUTH LAYOUT
+   Shared by:
+   Login
+   Forgot Password
+   Reset Password
+   Verify Email
+========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=DM+Serif+Display&display=swap');
+
+*,
+*::before,
+*::after{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body{
+    width:100%;
+    height:100%;
+}
+
+body{
+    font-family:"DM Sans",sans-serif;
+    background:#F8FAFC;
+    color:#111827;
+    overflow:hidden;
+}
+
+img{
+    display:block;
+    max-width:100%;
+}
+
+a{
+    text-decoration:none;
+}
+
+button,
+input{
+    font:inherit;
+}
+
+/* ==========================================================
+   PAGE
+========================================================== */
+
+.auth-page{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:clamp(12px,2vw,24px);
+
+    background:#F8FAFC;
+}
+
+/* ==========================================================
+   MAIN CONTAINER
+========================================================== */
+
+.auth-container{
+
+    width:min(1161px,95vw);
+
+    aspect-ratio:1161 / 737;
+
+    max-height:92vh;
+
+    display:grid;
+
+    grid-template-columns:43.32% 56.68%;
+
+    background:#FFFFFF;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:
+        0 10px 40px rgba(15,23,42,.06);
+}
+
+/* ==========================================================
+   LEFT PANEL
+========================================================== */
+
+.auth-left{
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:#091634;
+}
+
+.auth-bg{
+
+    position:absolute;
+
+    inset:0;
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+}
+
+.auth-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(207,98,12,.72) 0%,
+            rgba(54,22,57,.68) 28%,
+            rgba(20,11,58,.74) 58%,
+            rgba(8,7,52,.90) 100%
+        );
+}
+
+.auth-left-content{
+
+    position:relative;
+
+    z-index:2;
+
+    width:100%;
+
+    height:100%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:flex-start;
+
+    padding:
+        clamp(30px,4vh,48px)
+        clamp(34px,4vw,56px)
+        clamp(28px,4vh,38px);
+}
+
+/* ==========================================================
+   RIGHT PANEL
+========================================================== */
+
+.auth-right{
+
+    width:100%;
+
+    height:100%;
+
+    background:#FFFFFF;
+
+    display:flex;
+
+    flex-direction:column;
+
+    padding:
+        clamp(24px,3.5vh,36px)
+        clamp(40px,5vw,56px)
+        clamp(24px,3.5vh,36px);
+
+    overflow:hidden;
+}
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+/* Large Laptop */
+
+@media (max-width:1440px){
+
+    .auth-container{
+
+        width:min(1120px,95vw);
+    }
+
+}
+
+/* Standard Laptop */
+
+@media (max-width:1366px){
+
+    .auth-container{
+
+        width:min(1040px,96vw);
+    }
+
+}
+
+/* Tablet */
+
+@media (max-width:992px){
+
+    .auth-page{
+
+        padding:16px;
+    }
+
+    .auth-container{
+
+        width:100%;
+
+        max-width:720px;
+
+        aspect-ratio:auto;
+
+        grid-template-columns:1fr;
+    }
+
+    .auth-left{
+
+        display:none;
+    }
+
+    .auth-right{
+
+        padding:32px;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width:768px){
+
+    body{
+
+        overflow:auto;
+    }
+
+    .auth-page{
+
+        min-height:100vh;
+
+        padding:0;
+    }
+
+    .auth-container{
+
+        width:100%;
+
+        min-height:100vh;
+
+        border-radius:0;
+    }
+
+    .auth-right{
+
+        padding:24px 20px;
+    }
+
+}
+
+/* ==========================================================
+   LOGO
+========================================================== */
+
+.auth-logo{
+
+    width:clamp(120px,11vw,150px);
+
+    height:auto;
+
+    margin-bottom:clamp(12px,4vh,18px);
+
+}
+
+/* ==========================================================
+   HERO TITLE
+========================================================== */
+
+.auth-title{
+
+    font-family:"DM Serif Display",serif;
+
+    font-size:clamp(32px,2.3vw,40px);
+
+    font-weight:400;
+
+    line-height:1.12;
+
+    color:#FFFFFF;
+
+    margin-bottom:clamp(12px,2vh,18px);
+}
+
+/* ==========================================================
+   HERO DESCRIPTION
+========================================================== */
+
+.auth-subtitle{
+
+    font-family:"DM Sans",sans-serif;
+
+    font-size:clamp(16px,1.15vw,20px);
+
+    font-weight:500;
+
+    line-height:1.55;
+
+    color:#FFFFFF;
+
+    margin-bottom:clamp(24px,4vh,42px);
+}
+
+/* ==========================================================
+   FEATURE LIST
+========================================================== */
+
+.feature-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+    flex:1;
+
+    justify-content:flex-start;
+}
+
+.feature{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:clamp(12px,1vw,16px);
+}
+
+.feature-icon{
+
+    width:50px;
+
+    height:50px;
+
+    border-radius:50%;
+
+    background:rgba(9,16,45,.65);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-shrink:0;
+}
+
+.feature-icon img{
+
+    width:clamp(22px,1.8vw,28px);
+
+    height:clamp(22px,1.8vw,28px);
+
+    object-fit:contain;
+}
+
+.feature h3{
+
+    color:#FFFFFF;
+
+    font-family:"DM Sans",sans-serif;
+
+    font-size:clamp(18px,1.3vw,20px);
+
+    font-weight:600;
+
+    margin-bottom:4px;
+}
+
+.feature p{
+
+    font-family:"DM Sans",sans-serif;
+
+    font-size:clamp(11px,.8vw,12px);
+
+    font-weight:600;
+
+    line-height:1.45;
+
+    color:#FFFFFF;
+
+    opacity:.95;
+}
+/* ==========================================================
+   BOTTOM QUOTE
+========================================================== */
+
+.bottom-text{
+
+    margin-top:auto;
+
+    padding-top:30px;
+
+    font-family:"DM Sans",sans-serif;
+
+    font-size:clamp(15px,1vw,17px);
+
+    font-style:italic;
+
+    font-weight:800;
+
+    line-height:1.45;
+
+    color:#FFFFFF;
+
+    max-width:360px;
+}

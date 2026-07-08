@@ -1,0 +1,288 @@
+---
+import AuthLayout from "../components/auth/AuthLayout.astro";
+import "../styles/signup.css";
+
+import backArrow from "../assets/icons/backarrow.png";
+
+import userIcon from "../assets/icons/name.png";
+import mailIcon from "../assets/icons/mail.png";
+import lockIcon from "../assets/icons/lock.png";
+import hideIcon from "../assets/icons/hide.jpg";
+---
+
+<AuthLayout>
+
+<div class="signup-wrapper">
+
+    <!-- Back -->
+
+    <a href="/login" class="back-row">
+
+        <img
+            src={backArrow.src}
+            alt="Back"
+        />
+
+        <span>Back</span>
+
+    </a>
+
+    <!-- Stepper -->
+
+    <div class="stepper">
+
+        <div class="step active">
+
+            <div class="step-circle">
+
+                1
+
+            </div>
+
+            <span>
+
+                Enter Details
+
+            </span>
+
+        </div>
+
+        <div class="step-line"></div>
+
+        <div class="step">
+
+            <div class="step-circle">
+
+                2
+
+            </div>
+
+            <span>
+
+                Verify Email
+
+            </span>
+
+        </div>
+
+        <div class="step-line"></div>
+
+        <div class="step">
+
+            <div class="step-circle">
+
+                3
+
+            </div>
+
+            <span>
+
+                Profile Setup
+
+            </span>
+
+        </div>
+
+        <div class="step-line"></div>
+
+        <div class="step">
+
+            <div class="step-circle">
+
+                4
+
+            </div>
+
+            <span>
+
+                You're in
+
+            </span>
+
+        </div>
+
+    </div>
+
+    <!-- Heading -->
+
+    <div class="signup-header">
+
+        <h1>
+
+            Create your account
+
+        </h1>
+
+        <p>
+
+            Enter your details to get started with IGEN
+
+        </p>
+
+    </div>
+
+    <!-- Form -->
+
+    <form class="signup-form">
+            <!-- Full Name -->
+
+        <div class="input-group">
+
+            <label>
+
+                Full Name
+
+            </label>
+
+            <div class="input-wrapper">
+
+                <img
+                    src={userIcon.src}
+                    alt="User"
+                    class="input-icon"
+                />
+
+                <input
+                    type="text"
+                    placeholder="Enter your name"
+                />
+
+            </div>
+
+        </div>
+
+        <!-- Email -->
+
+        <div class="input-group">
+
+            <label>
+
+                Email ID
+
+            </label>
+
+            <div class="input-wrapper">
+
+                <img
+                    src={mailIcon.src}
+                    alt="Email"
+                    class="input-icon"
+                />
+
+                <input
+                    type="email"
+                    placeholder="Enter your email"
+                />
+
+            </div>
+
+        </div>
+
+        <!-- Password -->
+
+        <div class="input-group">
+
+            <label>
+
+                Password
+
+            </label>
+
+            <div class="input-wrapper">
+
+                <img
+                    src={lockIcon.src}
+                    alt="Password"
+                    class="input-icon"
+                />
+
+                <input
+                    type="password"
+                    placeholder="Enter your password"
+                />
+
+                <img
+                    src={hideIcon.src}
+                    alt="Hide Password"
+                    class="eye-icon"
+                />
+
+            </div>
+
+            <p class="helper-text">
+
+                Must be at least 8 characters with a mix of letters,
+                numbers &amp; symbols
+
+            </p>
+
+        </div>
+
+        <!-- Confirm Password -->
+
+        <div class="input-group">
+
+            <label>
+
+                Confirm Password
+
+            </label>
+
+            <div class="input-wrapper">
+
+                <img
+                    src={lockIcon.src}
+                    alt="Confirm Password"
+                    class="input-icon"
+                />
+
+                <input
+                    type="password"
+                    placeholder="Confirm your password"
+                />
+
+                <img
+                    src={hideIcon.src}
+                    alt="Hide Password"
+                    class="eye-icon"
+                />
+
+            </div>
+
+            <p class="helper-text">
+
+                Passwords must match
+
+            </p>
+
+        </div>
+                <!-- Create Account Button -->
+
+        <button
+            type="submit"
+            class="create-btn"
+        >
+
+            Create Account
+
+        </button>
+
+        <!-- Login Link -->
+
+        <p class="login-text">
+
+            Already have an account?
+
+            <a href="/login">
+
+                Login
+
+            </a>
+
+        </p>
+
+    </form>
+
+</div>
+
+</AuthLayout>

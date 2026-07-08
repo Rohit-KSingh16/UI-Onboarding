@@ -1,0 +1,543 @@
+/* =========================
+   GLOBAL
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "DM Sans", sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #0b1c30;
+}
+
+.sector-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.top-header {
+  height: 110px;
+  padding: 0 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  height: 82px;
+  width: auto;
+  object-fit: contain;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.search-box {
+  width: 260px;
+  height: 40px;
+  border: 1px solid rgba(224, 192, 177, 0.3);
+  border-radius: 8px;
+  background: #f8f8f8;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+}
+
+.search-box img {
+  width: 16px;
+  height: 16px;
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  margin-left: 10px;
+  font-size: 14px;
+}
+
+.header-icon {
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+}
+
+/* =========================
+   STEPPER
+========================= */
+
+.stepper {
+  width: 100%;
+  max-width: 1050px;
+  margin: 10px auto 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+}
+
+.step span {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  letter-spacing: 0.12px;
+  color: #64748b;
+}
+
+.step.completed span {
+  color: #0f172a;
+}
+
+.step.active span {
+  color: #191c1e;
+  font-weight: 700;
+}
+
+.circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid #e2e8f0;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.step.completed .circle {
+  background: #ff7a00;
+  border-color: #ff7a00;
+  color: #fff;
+}
+
+.step.active .circle {
+  border: 2px solid #ff7a00;
+  box-shadow: 0 0 0 4px rgba(255, 122, 0, 0.12);
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero-section {
+  background: #1d1d46;
+  min-height: 180px;
+  padding: 38px 56px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-left h1 {
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 38px;
+  margin-bottom: 12px;
+  letter-spacing: 0;
+}
+
+.hero-left p {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  max-width: 672px;
+}
+
+.hero-right {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.report-btn {
+  background: #ff7a00;
+  border: none;
+  border-radius: 8px;
+
+  height: 40px;
+  padding: 0 20px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+
+  cursor: pointer;
+}
+
+.report-btn img {
+  width: 14px;
+  height: 14px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+
+.status-card {
+  width: 160px;
+  background: white;
+  border: 1px solid #e86100;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.status-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status-top span {
+  font-size: 11px;
+  font-weight: 600;
+  color: #565e74;
+}
+
+.status-top h3 {
+  color: #e86100;
+}
+
+.status-card p {
+  margin-top: 10px;
+  color: #565e74;
+  font-size: 13px;
+}
+
+.progress {
+  margin-top: 10px;
+  height: 6px;
+  background: #d4d4d4;
+  border-radius: 20px;
+}
+
+.progress-fill {
+  width: 0%;
+  height: 100%;
+  background: #e86100;
+  border-radius: 20px;
+}
+
+/* =========================
+   FILTERS
+========================= */
+
+.filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 70px 20px;
+}
+
+.tabs {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.tabs button {
+  border: 1px solid #e0c0af;
+  background: white;
+  padding: 10px 20px;
+  border-radius: 999px;
+  cursor: pointer;
+  color: #565e74;
+}
+
+.tabs button.active {
+  background: #ff7a00;
+  color: white;
+  border-color: #ff7a00;
+}
+
+.country-search {
+  width: 260px;
+  height: 42px;
+  border: 1px solid rgba(224, 192, 177, 0.3);
+  border-radius: 8px;
+  padding: 0 14px;
+}
+
+/* =========================
+   SECTION TITLE
+========================= */
+
+.section-title {
+  padding: 0 70px;
+  color: #565e74;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.sector-grid {
+  padding: 0 70px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.sector-card {
+  background: white;
+  border: 1px solid #e0c0af;
+  border-radius: 12px;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.sector-card:hover {
+  transform: translateY(-3px);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.sector-icon {
+  width: 42px;
+  height: 42px;
+}
+
+.radio {
+  width: 24px;
+  height: 24px;
+  border: 2px solid #e0c0af;
+  border-radius: 50%;
+}
+
+.sector-card h3 {
+  margin-top: 16px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+  color: #0b1c30;
+}
+
+.sector-card p {
+  margin-top: 12px;
+  color: #565e74;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  min-height: 80px;
+}
+
+.tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+.tags span {
+  background: #eff4ff;
+  color: #565e74;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 15px;
+  text-transform: uppercase;
+}
+
+/* =========================
+   VIEW ALL
+========================= */
+
+.view-all {
+  text-align: right;
+  padding: 26px 88px;
+  color: #ff7b1b;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 0.14px;
+  cursor: pointer;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.bottom-bar {
+  background: #000033;
+  min-height: 90px;
+  padding: 20px 40px;
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.selection-status span {
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.selection-status p {
+  color: white;
+  margin-top: 8px;
+}
+
+.copyright {
+  color: white;
+  font-size: 12px;
+}
+
+.footer-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.back-btn {
+  width: 160px;
+  height: 48px;
+  border-radius: 8px;
+  border: 1px solid rgba(224, 192, 177, 0.3);
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.continue-btn {
+  width: 180px;
+  height: 48px;
+  border: none;
+  border-radius: 8px;
+  background: #ff7a1a;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1200px) {
+  .sector-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+
+  .hero-section {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .filters {
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  .sector-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bottom-bar {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+}
+
+/* ==========================
+   STEPPER LINES
+========================== */
+
+.step-line {
+  width: 120px;
+  height: 2px;
+  background: #dbe3ef;
+  margin-top: -22px;
+}
+
+.step-line.active {
+  background: #ff7a00;
+}
+
+/* ==========================
+   ACTIVE STEP DOT
+========================== */
+
+.step.active .circle {
+  position: relative;
+  border: 2px solid #ff7a00;
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(255,122,0,.1);
+}
+
+.step.active .circle::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background: #ff7a00;
+  border-radius: 50%;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%,-50%);
+}
+
+/* ==========================
+   SELECTED CARD
+========================== */
+
+.sector-card {
+  cursor: pointer;
+}
+
+.sector-card.selected {
+  border: 2px solid #ff7a00;
+  background: #fff8f3;
+}
+
+.sector-card.selected .radio {
+  border-color: #ff7a00;
+  background: #ff7a00;
+}
+
+/* ==========================
+   CONTINUE BUTTON
+========================== */
+
+.continue-btn:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}

@@ -1,0 +1,147 @@
+---
+import "../../styles/auth.css";
+
+import authBg from "../../assets/images/auth/auth-bg.png.png";
+import logoWhite from "../../assets/images/auth/igen-logo-white.png.png";
+
+import learnIcon from "../../assets/icons/learn.png";
+import connectIcon from "../../assets/icons/connect.png";
+import growIcon from "../../assets/icons/grow.png";
+
+const features = [
+  {
+    icon: learnIcon,
+    title: "Learn",
+    description: "Access curated resources\nand expert content."
+  },
+  {
+    icon: connectIcon,
+    title: "Connect",
+    description: "Network with peers\nand industry leaders."
+  },
+  {
+    icon: growIcon,
+    title: "Grow",
+    description: "Build skills and achieve\nyour goals."
+  }
+];
+---
+
+<div class="auth-page">
+
+    <div class="auth-container">
+
+        <!-- LEFT PANEL -->
+
+        <section class="auth-left">
+
+            <img
+                src={authBg.src}
+                alt="Background"
+                class="auth-bg"
+            />
+
+            <div class="auth-overlay"></div>
+
+            <div class="auth-left-content">
+
+                <img
+                    src={logoWhite.src}
+                    alt="IGEN"
+                    class="auth-logo"
+                />
+
+                <h1 class="auth-title">
+
+                    Your Growth.
+                    <br />
+                    Our Platform
+
+                </h1>
+
+                <p class="auth-subtitle">
+
+                    IGEN is your all-in-one platform to learn,
+                    <br />
+                    connect, collaborate and grow
+
+                </p>
+
+                <div class="feature-list">
+
+                    {
+
+                        features.map((feature)=>(
+
+                            <div class="feature">
+
+                                <div class="feature-icon">
+
+                                    <img
+                                        src={feature.icon.src}
+                                        alt={feature.title}
+                                    />
+
+                                </div>
+
+                                <div>
+
+                                    <h3>
+
+                                        {feature.title}
+
+                                    </h3>
+
+                                    <p>
+
+                                        {
+
+                                            feature.description
+                                            .split("\n")
+                                            .map((line)=>(
+
+                                                <>
+
+                                                    {line}
+
+                                                    <br/>
+
+                                                </>
+
+                                            ))
+
+                                        }
+
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        ))
+
+                    }
+
+                </div>
+
+                <div class="bottom-text">
+
+                    Empowering individuals to create impact and inspire change
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- RIGHT PANEL -->
+
+        <section class="auth-right">
+
+            <slot />
+
+        </section>
+
+    </div>
+
+</div>

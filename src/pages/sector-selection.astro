@@ -1,0 +1,416 @@
+---
+import "../styles/sector-selection.css";
+
+import logo from "../assets/images/onboarding/igen-logo-blue.png.png";
+import reportIcon from "../assets/images/onboarding/report.png";
+import technologyIcon from "../assets/images/onboarding/technology.jpg";
+import healthcareIcon from "../assets/images/onboarding/healthcare.jpg";
+import financeIcon from "../assets/images/onboarding/finance.jpg";
+import energyIcon from "../assets/images/onboarding/energy.jpg";
+
+import manufacturingIcon from "../assets/images/onboarding/manufacturing.jpg";
+import logisticsIcon from "../assets/images/onboarding/logistics.jpg";
+import retailIcon from "../assets/images/onboarding/retail.jpg";
+import aerospaceIcon from "../assets/images/onboarding/aerospace.jpg";
+
+import searchIcon from "../assets/images/onboarding/search.jpg";
+import notificationIcon from "../assets/images/onboarding/notification.jpg";
+import profileIcon from "../assets/images/onboarding/profile.jpg";
+
+const sectors = [
+  {
+    title: "Technology",
+    icon: technologyIcon.src,
+    description:
+      "Global software, cloud infrastructure, AI systems, and digital innovation intelligence.",
+    tags: ["AI LEADER", "HIGH GROWTH"],
+  },
+  {
+    title: "Healthcare",
+    icon: healthcareIcon.src,
+    description:
+      "Pharma analytics, biotech breakthroughs, and healthcare delivery systems monitoring.",
+    tags: ["PHARMA", "R&D HEAVY"],
+  },
+  {
+    title: "Finance",
+    icon: financeIcon.src,
+    description:
+      "Banking systems, fintech markets, investment intelligence, and economic monitoring.",
+    tags: ["MARKETS", "FINTECH"],
+  },
+  {
+    title: "Energy",
+    icon: energyIcon.src,
+    description:
+      "Renewable transition, grid stability, and fossil fuel geopolitical intelligence.",
+    tags: ["TRANSITION", "GEOPOLITICAL"],
+  },
+  {
+    title: "Manufacturing",
+    icon: manufacturingIcon.src,
+    description:
+      "Industrial automation, smart factories, and global production trend analysis.",
+    tags: ["INDUSTRY 4.0", "SCALABILITY"],
+  },
+  {
+    title: "Logistics",
+    icon: logisticsIcon.src,
+    description:
+      "Supply chain resilience, multimodal transport, and global shipping lane data.",
+    tags: ["SUPPLY CHAIN", "TRADE"],
+  },
+  {
+    title: "Retail",
+    icon: retailIcon.src,
+    description:
+      "Consumer behavior, e-commerce dominance, and physical retail optimization.",
+    tags: ["CONSUMER", "E-COM"],
+  },
+  {
+    title: "Aerospace",
+    icon: aerospaceIcon.src,
+    description:
+      "Satellite networks, defense technology, and commercial space exploration.",
+    tags: ["SPACE TECH", "DEFENSE"],
+  },
+];
+---
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sector Selection | IGEN</title>
+  <link
+  rel="preconnect"
+  href="https://fonts.googleapis.com"
+/>
+
+<link
+  rel="preconnect"
+  href="https://fonts.gstatic.com"
+  crossorigin
+/>
+
+<link
+  href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+  rel="stylesheet"
+/>
+</head>
+
+<body>
+
+<div class="sector-page">
+
+  <!-- HEADER -->
+
+  <header class="top-header">
+
+    <img src={logo.src} alt="IGEN" class="logo" />
+
+    <div class="header-right">
+
+      <div class="search-box">
+        <img src={searchIcon.src} alt="" />
+        <input
+          type="text"
+          placeholder="Search operational sectors ..."
+        />
+      </div>
+
+      <img src={notificationIcon.src} alt="" class="header-icon" />
+      <img src={profileIcon.src} alt="" class="header-icon" />
+
+    </div>
+
+  </header>
+
+  <!-- STEPPER -->
+
+  <section class="stepper">
+
+  <div class="step completed">
+    <div class="circle">✓</div>
+    <span>Login</span>
+  </div>
+
+  <div class="step-line active"></div>
+
+  <div class="step completed">
+    <div class="circle">✓</div>
+    <span>Signup</span>
+  </div>
+
+  <div class="step-line active"></div>
+
+  <div class="step active">
+    <div class="circle"></div>
+    <span>Sector Selection</span>
+  </div>
+
+  <div class="step-line"></div>
+
+  <div class="step">
+    <div class="circle"></div>
+    <span>Country Selection</span>
+  </div>
+
+  <div class="step-line"></div>
+
+  <div class="step">
+    <div class="circle"></div>
+    <span>Priority Entities</span>
+  </div>
+
+  <div class="step-line"></div>
+
+  <div class="step">
+    <div class="circle"></div>
+    <span>Account Setup</span>
+  </div>
+
+</section>
+
+  <!-- HERO -->
+
+  <section class="hero-section">
+
+    <div class="hero-left">
+
+      <h1>Select Active Intelligence Sectors</h1>
+
+      <p>
+        Choose 5 sectors to personalize your intelligence monitoring,
+        strategic forecasting, AI recommendations, and operational insights.
+      </p>
+
+    </div>
+
+    <div class="hero-right">
+
+      <button class="report-btn">
+
+  <img
+    src={reportIcon.src}
+    alt="Report"
+  />
+
+  <span>
+    View Sector Intelligence Report
+  </span>
+
+</button>
+
+      <div class="status-card">
+
+        <div class="status-top">
+          <span>STATUS</span>
+          <h3 id="selectedCount">0 / 5</h3>
+        </div>
+
+        <p>Selected</p>
+
+        <div class="progress">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FILTERS -->
+
+  <section class="filters">
+
+    <div class="tabs">
+
+      <button class="active">All</button>
+      <button>Trending</button>
+      <button>Technology</button>
+      <button>Finance</button>
+      <button>Healthcare</button>
+      <button>Energy</button>
+      <button>Manufacturing</button>
+
+    </div>
+
+    <input
+      class="country-search"
+      type="text"
+      placeholder="Search Country"
+    />
+
+  </section>
+
+  <!-- TITLE -->
+
+  <h4 class="section-title">
+    AVAILABLE SECTORS
+  </h4>
+
+  <!-- CARDS -->
+
+  <section class="sector-grid">
+
+    {
+      sectors.map((sector) => (
+
+        <div
+  class="sector-card"
+  data-sector={sector.title}
+>
+
+          <div class="card-top">
+
+            <img
+              src={sector.icon}
+              alt={sector.title}
+              class="sector-icon"
+            />
+
+            <div class="radio"></div>
+
+          </div>
+
+          <h3>{sector.title}</h3>
+
+          <p>{sector.description}</p>
+
+          <div class="tags">
+
+            {
+              sector.tags.map((tag) => (
+                <span>{tag}</span>
+              ))
+            }
+
+          </div>
+
+        </div>
+
+      ))
+    }
+
+  </section>
+
+  <div class="view-all">
+    View All Sectors
+  </div>
+
+  <!-- FOOTER -->
+
+  <footer class="bottom-bar">
+
+    <div class="selection-status">
+
+      <span>SELECTION STATUS</span>
+
+      <p>
+        Please select 5 sectors to continue.
+      </p>
+
+    </div>
+
+    <div class="copyright">
+      © 2024 IGEN Intelligence Systems. Terminal Access Restricted.
+    </div>
+
+    <div class="footer-buttons">
+
+      <button class="back-btn">
+        BACK
+      </button>
+
+      <button
+  class="continue-btn"
+  id="continueBtn"
+  disabled
+>
+  Continue →
+</button>
+
+    </div>
+
+  </footer>
+
+</div>
+
+</div>
+
+<script>
+
+document.addEventListener("DOMContentLoaded", () => {
+
+  const cards =
+    document.querySelectorAll(".sector-card");
+
+  const countEl =
+    document.getElementById("selectedCount");
+
+  const progress =
+    document.getElementById("progressFill");
+
+  const continueBtn =
+    document.getElementById("continueBtn");
+
+  let selected = [];
+
+  cards.forEach(card => {
+
+    card.addEventListener("click", () => {
+
+      const sector = card.dataset.sector;
+
+      if (card.classList.contains("selected")) {
+
+        card.classList.remove("selected");
+
+        selected =
+          selected.filter(item => item !== sector);
+
+      } else {
+
+        if (selected.length >= 5) {
+          alert("You can select only 5 sectors.");
+          return;
+        }
+
+        card.classList.add("selected");
+
+        selected.push(sector);
+      }
+
+      countEl.textContent =
+        `${selected.length} / 5`;
+
+      progress.style.width =
+        `${selected.length * 20}%`;
+
+      continueBtn.disabled =
+        selected.length !== 5;
+
+    });
+
+  });
+
+  continueBtn.addEventListener("click", () => {
+
+    localStorage.setItem(
+      "selectedSectors",
+      JSON.stringify(selected)
+    );
+
+    window.location.href =
+      "/country-selection";
+
+  });
+
+});
+
+</script>
+
+</body>
+</html>

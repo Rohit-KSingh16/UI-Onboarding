@@ -1,0 +1,399 @@
+/* ==========================================================
+   CHECK YOUR EMAIL
+========================================================== */
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=DM+Serif+Display&display=swap");
+.check-email-wrapper{
+  width:100%;
+  max-width:620px;
+
+  margin:0 auto;
+
+  margin-top:-18px;
+}
+
+/* ==========================================================
+   BACK
+========================================================== */
+
+.back-button{
+
+  display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    width:max-content;
+
+    color:#525252;
+
+    text-decoration:none;
+
+    font-size:14px;
+
+    font-weight:400;
+
+    margin-left:-50px;
+
+    margin-top:8px;
+
+    margin-bottom:34px;
+}
+
+.back-button img{
+
+    width:20px;
+
+    height:20px;
+}
+
+/* ==========================================================
+   STEPPER
+========================================================== */
+
+.stepper{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:flex-start;
+
+    gap:14px;
+
+    margin-bottom:36px;
+}
+
+.step{
+
+    width:72px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+}
+
+.circle{
+
+    width:36px;
+
+    height:36px;
+    min-width:36px;
+
+    min-height:36px;
+
+    border-radius:50%;
+
+    border:2px solid #CBD5E1;
+
+    background:#FFFFFF;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:16px;
+
+    font-weight:700;
+
+    color:#64748B;
+}
+
+.active-circle{
+
+    background:#0057E7;
+
+    border:none;
+
+    color:#FFFFFF;
+}
+
+.step-line{
+
+    width:82px;
+
+    height:2px;
+
+    background:#E5E7EB;
+
+    margin-top:18px;
+}
+
+.step span{
+
+    margin-top:6px;
+
+    font-size:11px;
+
+    font-weight:600;
+
+    color:#64748B;
+
+    text-align:center;
+
+    line-height:15px;
+}
+
+.active-text{
+
+    color:#0057E7 !important;
+}
+
+/* ==========================================================
+   EMAIL ILLUSTRATION
+========================================================== */
+
+.email-illustration{
+
+    position:relative;
+
+    width:108px;
+
+    height:108px;
+
+    margin:6px auto 28px;
+}
+
+.outer-circle{
+
+    width:108px;
+
+    height:108px;
+
+    border-radius:50%;
+
+    background:rgba(37,99,235,.20);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+.inner-square{
+
+    width:56px;
+
+    height:56px;
+
+    background:#2563EB;
+
+    border-radius:11px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    box-shadow:
+    0 4px 6px rgba(255,122,0,.18),
+    0 10px 15px rgba(38,100,235,.35);
+}
+
+.inner-square img{
+
+    width:26px;
+
+    height:26px;
+
+    object-fit:contain;
+}
+
+.dot{
+
+    position:absolute;
+
+    border-radius:50%;
+}
+
+.dot-blue{
+
+    width:14px;
+
+    height:14px;
+
+    background:rgba(0,74,198,.20);
+
+    top:2px;
+
+    right:2px;
+}
+
+.dot-green{
+
+    width:18px;
+
+    height:18px;
+
+    background:rgba(0,98,66,.10);
+
+    left:-12px;
+
+    bottom:10px;
+}
+
+/* ==========================================================
+   TITLE
+========================================================== */
+
+.page-content{
+
+    text-align:center;
+
+    margin-bottom:24px;
+}
+
+.page-content h1{
+
+    color:#0B1221;
+
+    font-size:28px;
+
+    font-weight:700;
+
+    line-height:1.15;
+
+    margin-bottom:10px;
+}
+
+.page-content p{
+
+    color:#6B7280;
+
+    font-size:14px;
+
+    font-weight:400;
+
+    line-height:1.65;
+}
+
+/* ==========================================================
+   BUTTON
+========================================================== */
+
+.gmail-btn{
+
+    width:100%;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#2563EB;
+
+    color:#FFFFFF;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    cursor:pointer;
+
+    font-family:"DM Sans",sans-serif;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:.25s;
+
+    box-shadow:
+        0 4px 6px rgba(37,99,235,.18),
+        0 8px 12px rgba(37,99,235,.18);
+}
+
+.gmail-btn:hover{
+
+    background:#1D4ED8;
+}
+
+
+
+.gmail-btn img{
+
+    width:20px;
+
+    height:20px;
+}
+
+/* ==========================================================
+   DIVIDER
+========================================================== */
+
+.divider{
+
+    display:flex;
+
+    align-items:center;
+
+    margin:18px 0 14px;
+}
+
+.divider span{
+
+    flex:1;
+
+    height:1px;
+
+    background:#E5E7EB;
+}
+
+.divider p{
+
+    margin:0 12px;
+
+    color:#9CA3AF;
+
+    font-size:11px;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+}
+
+/* ==========================================================
+   RESEND
+========================================================== */
+
+.resend-text{
+
+    text-align:center;
+
+    font-family:"DM Sans",sans-serif;
+
+    font-size:14px;
+
+    font-weight:500;
+
+    color:#64748B;
+
+    margin-top:4px;
+}
+
+.resend-text a{
+
+    color:#2563EB;
+
+    font-weight:600;
+
+    text-decoration:none;
+
+    margin-left:4px;
+}
+
+.resend-text a:hover{
+
+    text-decoration:underline;
+}

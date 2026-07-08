@@ -1,0 +1,140 @@
+---
+import AuthLayout from "../components/auth/AuthLayout.astro";
+import "../styles/check-your-email.css";
+
+import backArrow from "../assets/icons/backarrow.png";
+import mailIcon from "../assets/icons/mail2.png";
+
+const title = "Check your email";
+---
+
+<AuthLayout>
+
+    <div class="check-email-wrapper">
+
+        <!-- Back -->
+
+        <a href="/forgot-password" class="back-button">
+
+            <img
+                src={backArrow.src}
+                alt="Back"
+            />
+
+            <span>Back</span>
+
+        </a>
+
+        <!-- Stepper -->
+
+        <div class="stepper">
+
+            <div class="step">
+
+                <div class="circle active-circle">
+                    1
+                </div>
+
+                <span class="active-text">
+                    Verify Email
+                </span>
+
+            </div>
+
+            <div class="step-line"></div>
+
+            <div class="step">
+
+                <div class="circle">
+                    2
+                </div>
+
+                <span>
+                    Reset Password
+                </span>
+
+            </div>
+
+        </div>
+
+        <!-- Email Illustration -->
+
+        <div class="email-illustration">
+
+            <span class="dot dot-blue"></span>
+
+            <span class="dot dot-green"></span>
+
+            <div class="outer-circle">
+
+                <div class="inner-square">
+
+                    <img
+                        src={mailIcon.src}
+                        alt="Email"
+                    />
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Heading -->
+
+        <div class="page-content">
+
+            <h1>
+                {title}
+            </h1>
+
+            <p>
+                We sent a password reset link to your email.
+                <br />
+                Please check your inbox
+            </p>
+
+        </div>
+
+        <!-- Button -->
+
+        <button class="gmail-btn">
+
+            <img
+                src={mailIcon.src}
+                alt="Mail"
+            />
+
+            <span>
+                Open Gmail
+            </span>
+
+        </button>
+
+        <!-- Divider -->
+
+        <div class="divider">
+
+            <span></span>
+
+            <p>OR</p>
+
+            <span></span>
+
+        </div>
+
+        <!-- Footer -->
+
+        <div class="resend-text">
+
+            Didn't receive the email?
+
+            <a href="#">
+                Resend
+            </a>
+
+        </div>
+
+    </div>
+
+</AuthLayout>

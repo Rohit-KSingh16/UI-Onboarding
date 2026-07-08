@@ -1,0 +1,209 @@
+---
+import AuthLayout from "../components/auth/AuthLayout.astro";
+import "../styles/verify-email.css";
+import backArrow from "../assets/icons/backarrow.png";
+import checkIcon from "../assets/icons/check.png";
+
+import timerIcon from "../assets/icons/SVG (4).jpg";
+import editIcon from "../assets/icons/SVG (3).jpg";
+---
+
+<AuthLayout>
+
+<div class="verify-wrapper">
+
+    <!-- Back -->
+
+    <a href="/register" class="back-button">
+
+        <img src={backArrow.src} alt="Back" />
+
+        <span>Back</span>
+
+    </a>
+
+    <!-- Stepper -->
+
+    <div class="register-stepper">
+
+        <!-- Step 1 -->
+
+        <div class="step completed">
+
+            <div class="step-circle completed">
+
+                <img src={checkIcon.src} alt="" />
+
+            </div>
+
+            <span>Enter Details</span>
+
+        </div>
+
+        <div class="step-line active"></div>
+
+        <!-- Step 2 -->
+
+        <div class="step active">
+
+            <div class="step-circle active">
+
+                2
+
+            </div>
+
+            <span>Verify Email</span>
+
+        </div>
+
+        <div class="step-line"></div>
+
+        <!-- Step 3 -->
+
+        <div class="step">
+
+            <div class="step-circle">
+
+                3
+
+            </div>
+
+            <span>Profile Setup</span>
+
+        </div>
+
+        <div class="step-line"></div>
+
+        <!-- Step 4 -->
+
+        <div class="step">
+
+            <div class="step-circle">
+
+                4
+
+            </div>
+
+            <span>You're in</span>
+
+        </div>
+
+    </div>
+
+    <!-- Heading -->
+
+    <div class="verify-header">
+
+        <h1>
+
+            Verify your email
+
+        </h1>
+
+        <p>
+
+            Enter the 6-digit verification code sent to
+
+        </p>
+
+        <h3>
+
+            john.doe@example.com
+
+        </h3>
+
+    </div>
+
+    <!-- OTP -->
+
+    <div class="otp-wrapper">
+
+        <input maxlength="1" autofocus />
+
+        <input maxlength="1" />
+
+        <input maxlength="1" />
+
+        <input maxlength="1" />
+
+        <input maxlength="1" />
+
+        <input maxlength="1" />
+
+    </div>
+
+    <!-- Timer -->
+
+    <div class="timer-row">
+
+        <img
+            src={timerIcon.src}
+            alt="Timer"
+        />
+
+        <span>
+
+            Code expires in
+
+        </span>
+
+        <strong>
+
+            02:45
+
+        </strong>
+
+    </div>
+
+    <!-- Divider -->
+
+    <div class="verify-divider">
+
+        <span></span>
+
+        <p>
+
+            Didn't receive the code?
+
+        </p>
+
+        <span></span>
+
+    </div>
+
+    <!-- Resend -->
+
+    <button class="resend-btn">
+
+        Resend Code
+
+    </button>
+
+    <!-- Verify -->
+
+    <button class="verify-btn">
+
+        Verify Email
+
+    </button>
+
+    <!-- Change Email -->
+
+    <button class="change-email-btn">
+
+        <img
+            src={editIcon.src}
+            alt=""
+        />
+
+        <span>
+
+            Change Email Address
+
+        </span>
+
+    </button>
+
+</div>
+
+</AuthLayout>

@@ -1,0 +1,404 @@
+---
+import "../styles/country-selection.css";
+
+import logo from "../assets/images/onboarding/igen-logo-blue.png.png";
+
+import usaFlag from "../assets/images/onboarding/usa.png";
+import indiaFlag from "../assets/images/onboarding/india.png";
+import chinaFlag from "../assets/images/onboarding/china.png";
+import uaeFlag from "../assets/images/onboarding/uae.png";
+import germanyFlag from "../assets/images/onboarding/germany.png";
+import ukFlag from "../assets/images/onboarding/uk.png";
+import japanFlag from "../assets/images/onboarding/japan.png";
+import singaporeFlag from "../assets/images/onboarding/singapore.png";
+
+import searchIcon from "../assets/images/onboarding/search.jpg";
+import notificationIcon from "../assets/images/onboarding/notification.jpg";
+import profileIcon from "../assets/images/onboarding/profile.jpg";
+import reportIcon from "../assets/images/onboarding/report.png";
+
+const countries = [
+  {
+    title: "United States",
+    icon: usaFlag.src,
+    description:
+      "Global financial leadership, AI innovation, defense intelligence, and technology dominance.",
+    tags: ["GLOBAL POWER", "AI LEADER"],
+  },
+  {
+    title: "India",
+    icon: indiaFlag.src,
+    description:
+      "Emerging digital economy, manufacturing expansion, and geopolitical influence.",
+    tags: ["FAST GROWTH", "TECH HUB"],
+  },
+  {
+    title: "China",
+    icon: chinaFlag.src,
+    description:
+      "Manufacturing leadership, export intelligence, and strategic global trade influence.",
+    tags: ["TRADE POWER", "INDUSTRIAL"],
+  },
+  {
+    title: "UAE",
+    icon: uaeFlag.src,
+    description:
+      "Energy markets, logistics infrastructure, and Middle East investment leadership.",
+    tags: ["ENERGY", "LOGISTICS"],
+  },
+  {
+    title: "Germany",
+    icon: germanyFlag.src,
+    description:
+      "European economic engine, automotive excellence, and high-precision engineering.",
+    tags: ["EU HUB", "INDUSTRY 4.0"],
+  },
+  {
+    title: "United Kingdom",
+    icon: ukFlag.src,
+    description:
+      "Global financial services hub, life sciences, and deep diplomatic influence.",
+    tags: ["FINANCE HUB", "R&D LEADER"],
+  },
+  {
+    title: "Japan",
+    icon: japanFlag.src,
+    description:
+      "Robotics innovation, advanced manufacturing, and strategic East Asian security role.",
+    tags: ["TECH MASTERY", "ROBOTICS"],
+  },
+  {
+    title: "Singapore",
+    icon: singaporeFlag.src,
+    description:
+      "Prime global trade gateway, wealth management, and digital infrastructure excellence.",
+    tags: ["TRADE HUB", "WEALTH MGMT"],
+  },
+];
+---
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Country Selection | IGEN</title>
+</head>
+
+<body>
+
+<div class="country-page">
+
+  <!-- HEADER -->
+
+  <header class="top-header">
+
+    <img src={logo.src} alt="IGEN" class="logo" />
+
+    <div class="header-right">
+
+      <div class="search-box">
+        <img src={searchIcon.src} alt="" />
+        <input
+          type="text"
+          placeholder="Search operational countries ..."
+        />
+      </div>
+
+      <img src={notificationIcon.src} alt="" class="header-icon" />
+      <img src={profileIcon.src} alt="" class="header-icon" />
+
+    </div>
+
+  </header>
+
+  <!-- STEPPER -->
+
+  <section class="stepper">
+
+  <div class="step completed">
+    <div class="circle">✓</div>
+    <span>Login</span>
+  </div>
+
+  <div class="step-line active"></div>
+
+  <div class="step completed">
+    <div class="circle">✓</div>
+    <span>Signup</span>
+  </div>
+
+  <div class="step-line active"></div>
+
+  <div class="step completed">
+    <div class="circle">✓</div>
+    <span>Sector Selection</span>
+  </div>
+
+  <div class="step-line active"></div>
+
+  <div class="step active">
+    <div class="circle"></div>
+    <span>Country Selection</span>
+  </div>
+
+  <div class="step-line"></div>
+
+  <div class="step">
+    <div class="circle"></div>
+    <span>Priority Entities</span>
+  </div>
+
+  <div class="step-line"></div>
+
+  <div class="step">
+    <div class="circle"></div>
+    <span>Account Setup</span>
+  </div>
+
+</section>
+
+  <!-- HERO -->
+
+  <section class="hero-section">
+
+    <div class="hero-left">
+
+      <h1>Select Strategic Intelligence Countries</h1>
+
+      <p>
+        Choose 8 countries to activate your global intelligence
+        monitoring network. These selections will personalize
+        geopolitical analysis, economic tracking, and strategic
+        forecasting systems.
+      </p>
+
+    </div>
+
+    <div class="hero-right">
+
+      <button class="report-btn">
+        <img src={reportIcon.src} alt="" />
+        View Sector Intelligence Report
+      </button>
+
+      <div class="status-card">
+
+        <div class="status-top">
+          <span>STATUS</span>
+          <h3 id="selectedCount">0 / 8</h3>
+        </div>
+
+        <p>Selected</p>
+
+        <div class="progress">
+          <div
+            class="progress-fill"
+            id="progressFill"
+          ></div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FILTERS -->
+
+  <section class="filters">
+
+    <div class="tabs">
+
+      <button class="active">All</button>
+      <button>North America</button>
+      <button>Europe</button>
+      <button>Asia</button>
+      <button>Middle East</button>
+      <button>Africa</button>
+      <button>South America</button>
+
+    </div>
+
+    <input
+      class="country-search"
+      type="text"
+      placeholder="Search Country"
+    />
+
+  </section>
+
+  <h4 class="section-title">
+    AVAILABLE COUNTRIES
+  </h4>
+
+  <!-- GRID -->
+
+  <section class="country-grid">
+
+    {
+      countries.map((country) => (
+
+        <div
+          class="country-card"
+          data-country={country.title}
+        >
+
+          <div class="card-top">
+
+            <img
+              src={country.icon}
+              alt={country.title}
+              class="country-flag"
+            />
+
+            <div class="radio"></div>
+
+          </div>
+
+          <h3>{country.title}</h3>
+
+          <p>{country.description}</p>
+
+          <div class="tags">
+
+            {
+              country.tags.map(tag => (
+                <span>{tag}</span>
+              ))
+            }
+
+          </div>
+
+        </div>
+
+      ))
+    }
+
+  </section>
+
+  <div class="view-all">
+    View All Countries
+  </div>
+
+  <!-- FOOTER -->
+
+  <footer class="bottom-bar">
+
+    <div class="selection-status">
+
+      <span>SELECTION STATUS</span>
+
+      <p>
+        Please select 8 countries to continue.
+      </p>
+
+    </div>
+
+    <div class="copyright">
+      © 2024 IGEN Intelligence Systems. Terminal Access Restricted.
+    </div>
+
+    <div class="footer-buttons">
+
+      <button class="back-btn">
+        BACK
+      </button>
+
+      <button
+        id="continueBtn"
+        class="continue-btn"
+        disabled
+      >
+        Continue →
+      </button>
+
+    </div>
+
+  </footer>
+
+</div>
+
+<script>
+
+document.addEventListener("DOMContentLoaded", () => {
+
+  const cards =
+    document.querySelectorAll(".country-card");
+
+  const countEl =
+    document.getElementById("selectedCount");
+
+  const progress =
+    document.getElementById("progressFill");
+
+  const continueBtn =
+    document.getElementById("continueBtn");
+
+  let selectedCountries = [];
+
+  cards.forEach(card => {
+
+    card.addEventListener("click", () => {
+
+      const country =
+        card.dataset.country;
+
+      if (
+        card.classList.contains("selected")
+      ) {
+
+        card.classList.remove("selected");
+
+        selectedCountries =
+          selectedCountries.filter(
+            item => item !== country
+          );
+
+      } else {
+
+        if (
+          selectedCountries.length >= 8
+        ) {
+          return;
+        }
+
+        card.classList.add("selected");
+
+        selectedCountries.push(country);
+
+      }
+
+      countEl.textContent =
+        `${selectedCountries.length} / 8`;
+
+      progress.style.width =
+        `${(selectedCountries.length / 8) * 100}%`;
+
+      continueBtn.disabled =
+        selectedCountries.length !== 8;
+
+    });
+
+  });
+
+  continueBtn.addEventListener(
+    "click",
+    () => {
+
+      localStorage.setItem(
+        "selectedCountries",
+        JSON.stringify(selectedCountries)
+      );
+
+      window.location.href =
+        "/priority-entities";
+
+    }
+  );
+
+});
+
+</script>
+
+</body>
+</html>

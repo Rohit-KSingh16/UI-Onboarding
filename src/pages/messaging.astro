@@ -1,0 +1,890 @@
+---
+import "../styles/messaging.css";
+
+/* Logo */
+import igenLogo from "../assets/images/message/igen logo.png";
+
+/* Profile Images */
+import jensen from "../assets/images/message/jensen.jpg";
+import jensen1 from "../assets/images/message/jesen1.jpg";
+import satya from "../assets/images/message/satya.jpg";
+import sundar from "../assets/images/message/sundar.jpg";
+import safra from "../assets/images/message/safra.jpg";
+import arvind from "../assets/images/message/arvind.jpg";
+import userprofile from "../assets/images/message/userprofile.jpg";
+
+/* Connection Images */
+import gold1 from "../assets/images/message/gold1.jpg";
+import gold2 from "../assets/images/message/gold2.jpg";
+import gold3 from "../assets/images/message/gold3.jpg";
+import gold4 from "../assets/images/message/gold4.jpg";
+import gold5 from "../assets/images/message/gold5.jpg";
+
+/* Icons */
+import icon1 from "../assets/images/message/Icon-1.jpg";
+import icon4 from "../assets/images/message/Icon-4.jpg";
+import icon6 from "../assets/images/message/Icon-6.jpg";
+import icon7 from "../assets/images/message/Icon-7.jpg";
+import icon8 from "../assets/images/message/Icon-8.jpg";
+import icon9 from "../assets/images/message/Icon-9.jpg";
+import icon10 from "../assets/images/message/Icon-10.jpg";
+import icon12 from "../assets/images/message/Icon-12.jpg";
+import icon15 from "../assets/images/message/Icon-15.jpg";
+import icon17 from "../assets/images/message/Icon-17.jpg";
+import icon18 from "../assets/images/message/Icon-18.jpg";
+import icon19 from "../assets/images/message/Icon-19.jpg";
+import icon21 from "../assets/images/message/Icon-21.jpg";
+import icon23 from "../assets/images/message/Icon-23.jpg";
+import icon24 from "../assets/images/message/Icon-24.jpg";
+import icon25 from "../assets/images/message/Icon-25.jpg";
+
+/* Dynamic Data */
+
+const conversations = [
+  {
+    name: "Jensen Huang",
+    role: "Founder & CEO, NVIDIA",
+    message: "The roadmap looks solid for the APAC region.",
+    time: "10:42 AM",
+    image: jensen,
+    active: true
+  },
+  {
+    name: "Satya Nadella",
+    role: "CEO, Microsoft",
+    message: "Let's coordinate on the cloud initiative next week.",
+    time: "Yesterday",
+    image: satya
+  },
+  {
+    name: "Sundar Pichai",
+    role: "CEO, Alphabet",
+    message: "The AI principles document is ready for review.",
+    time: "Yesterday",
+    image: sundar
+  },
+  {
+    name: "Executive AI Council",
+    role: "12 Members",
+    message: "Mark: We need to finalize the ethics framework.",
+    time: "Tue",
+    icon: icon17
+  },
+  {
+    name: "Strategic Partnerships",
+    role: "8 Members",
+    message: "Sarah: New JV proposal attached below.",
+    time: "Mon",
+    icon: icon17,
+    count: 3
+  }
+];
+
+const smartReplies = [
+  "Schedule Executive Call",
+  "Share Intelligence Report",
+  "Confirm Meeting"
+];
+---
+
+<div class="messaging-page">
+
+  <!-- LEFT SIDEBAR -->
+
+  <aside class="sidebar">
+
+    <div class="admin-profile">
+
+      <div class="admin-icon">
+        <img src={icon8.src} alt="" />
+      </div>
+
+      <div>
+        <h3>Enterprise Admin</h3>
+        <span>Premium Tier</span>
+      </div>
+
+    </div>
+
+    <nav class="sidebar-menu">
+
+      <a href="#">
+        Profile Overview
+      </a>
+
+      <a href="#">
+        My News
+      </a>
+
+      <a href="#">
+        Authority & Recognition
+      </a>
+
+      <a href="#">
+        Events
+      </a>
+
+      <a href="#" class="active">
+
+        <img
+          src={icon8.src}
+          alt=""
+        />
+
+        Messaging
+
+      </a>
+
+    </nav>
+
+  </aside>
+
+  <!-- MAIN -->
+
+  <main class="messaging-main">
+
+    <!-- HEADER -->
+
+    <header class="messaging-header">
+
+      <div class="header-logo">
+
+        <img
+          src={igenLogo.src}
+          alt="IGEN"
+        />
+
+      </div>
+
+      <div class="header-search">
+
+        <img
+          src={icon10.src}
+          alt=""
+        />
+
+        <input
+          type="text"
+          placeholder="Search insights..."
+        />
+
+      </div>
+
+      <div class="header-actions">
+
+        <button class="notification-btn">
+
+          <img
+            src={icon7.src}
+            alt=""
+          />
+
+        </button>
+
+        <div class="header-profile">
+
+          <img
+            src={userprofile.src}
+            alt=""
+          />
+
+        </div>
+
+      </div>
+
+    </header>
+
+    <!-- 3 COLUMN GRID -->
+
+    <section class="messaging-content">
+
+      <!-- CONVERSATION PANEL -->
+
+      <div class="conversation-panel">
+
+        <div class="conversation-search">
+
+          <img
+            src={icon10.src}
+            alt=""
+          />
+
+          <input
+            type="text"
+            placeholder="Search contacts..."
+          />
+
+        </div>
+
+        <div class="conversation-list">
+
+          {
+            conversations.map((item, index) => (
+
+              <div
+                class={`conversation-item ${item.active ? "active" : ""}`}
+              >
+
+                <div class="conversation-avatar">
+
+                  {
+                    item.image ? (
+
+                      <>
+                        <img
+                          src={item.image.src}
+                          alt={item.name}
+                        />
+
+                        {item.active && (
+                          <span class="online-dot"></span>
+                        )}
+                      </>
+
+                    ) : (
+
+                      <div class="group-icon">
+
+                        <img
+                          src={item.icon?.src || icon17.src}
+                          alt=""
+                        />
+
+                      </div>
+
+                    )
+                  }
+
+                </div>
+
+                <div class="conversation-body">
+
+                  <div class="conversation-top">
+
+                    <h4>
+                      {item.name}
+                    </h4>
+
+                    <span>
+                      {item.time}
+                    </span>
+
+                  </div>
+
+                  <p class="conversation-role">
+                    {item.role}
+                  </p>
+
+                  <p class="conversation-message">
+                    {item.message}
+                  </p>
+
+                </div>
+
+                {
+                  item.count && (
+
+                    <div class="unread-badge">
+                      {item.count}
+                    </div>
+
+                  )
+                }
+
+                {
+                  index === 1 && (
+                    <div class="new-dot"></div>
+                  )
+                }
+
+              </div>
+
+            ))
+          }
+
+        </div>
+
+      </div>
+
+      <!-- CHAT PANEL START -->
+
+      <div class="chat-panel">
+
+        <div class="chat-header">
+
+          <div class="chat-user">
+
+            <div class="chat-user-image">
+
+              <img
+                src={jensen1.src}
+                alt=""
+              />
+
+              <span class="online-status"></span>
+
+            </div>
+
+            <div>
+
+              <h3>
+                Jensen Huang
+              </h3>
+
+              <span>
+                FOUNDER & CEO, NVIDIA
+              </span>
+
+            </div>
+
+          </div>
+
+          <div class="chat-actions">
+
+            <button>
+              <img src={icon24.src} alt="" />
+            </button>
+
+            <button>
+              <img src={icon21.src} alt="" />
+            </button>
+
+            <button>
+              <img src={icon18.src} alt="" />
+            </button>
+
+          </div>
+
+        </div>
+
+        <div class="messages-wrapper">
+                  <!-- AI SUMMARY -->
+
+          <div class="ai-summary-card">
+
+            <img
+              src={icon23.src}
+              alt=""
+            />
+
+            <div>
+
+              <h5>
+                AI Conversation Summary
+              </h5>
+
+              <p>
+                Discussion focused on AI infrastructure
+                collaboration and regional expansion
+                strategy. Infrastructure benchmarks and
+                timeline for H200 deployment discussed.
+              </p>
+
+            </div>
+
+          </div>
+
+          <!-- INCOMING MESSAGE -->
+
+          <div class="message-row incoming">
+
+            <img
+              src={gold1.src}
+              alt=""
+              class="bubble-avatar"
+            />
+
+            <div class="message-bubble incoming-bubble">
+
+              <p>
+                The roadmap looks solid for
+                the APAC region. We should
+                synchronize our supply chains
+                to match the demand spikes
+                you're projecting for Q3.
+              </p>
+
+              <span>
+                10:40 AM
+              </span>
+
+            </div>
+
+          </div>
+
+          <!-- PDF MESSAGE -->
+
+          <div class="message-row incoming">
+
+            <img
+              src={gold2.src}
+              alt=""
+              class="bubble-avatar"
+            />
+
+            <div class="message-bubble incoming-bubble pdf-bubble">
+
+              <div class="pdf-card">
+
+                <div class="pdf-left">
+
+                  <div class="pdf-icon-box">
+
+                    <img
+                      src={icon9.src}
+                      alt=""
+                    />
+
+                  </div>
+
+                  <div>
+
+                    <h6>
+                      Strategic AI Roadmap.pdf
+                    </h6>
+
+                    <span>
+                      4.2 MB • Adobe Acrobat
+                    </span>
+
+                  </div>
+
+                </div>
+
+                <img
+                  src={icon6.src}
+                  alt=""
+                  class="download-icon"
+                />
+
+              </div>
+
+              <p>
+                Here is the latest draft of the
+                expansion roadmap for your final
+                review.
+              </p>
+
+              <span>
+                10:42 AM
+              </span>
+
+            </div>
+
+          </div>
+
+          <!-- OUTGOING MESSAGE -->
+
+          <div class="message-row outgoing">
+
+            <div class="message-bubble outgoing-bubble">
+
+              <p>
+                Thanks, Jensen. Reviewing the
+                supply chain synchronization now.
+                My team will have feedback by EOD.
+                Can we schedule a brief sync
+                tomorrow to finalize?
+              </p>
+
+              <div class="outgoing-footer">
+
+                <span>
+                  10:45 AM
+                </span>
+
+                <img
+                  src={icon25.src}
+                  alt=""
+                />
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- MESSAGE COMPOSER -->
+
+          <div class="message-composer">
+
+            <div class="composer-box">
+
+              <div class="composer-input">
+
+                Type your strategic executive
+                message...
+
+              </div>
+
+              <div class="composer-toolbar">
+
+                <div class="composer-left">
+
+                  <button class="toolbar-btn">
+
+                    <img
+                      src={icon19.src}
+                      alt=""
+                    />
+
+                  </button>
+
+                  <div class="ai-assistant">
+
+                    <img
+                      src={icon23.src}
+                      alt=""
+                    />
+
+                    <span>
+                      AI Assistant
+                    </span>
+
+                  </div>
+
+                </div>
+
+                <button class="toolbar-btn">
+
+                  <img
+                    src={icon1.src}
+                    alt=""
+                  />
+
+                </button>
+
+              </div>
+
+            </div>
+
+            <button class="send-btn">
+
+              <span>
+                Send
+              </span>
+
+              <img
+                src={icon25.src}
+                alt=""
+              />
+
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- RIGHT SIDEBAR STARTS HERE -->
+
+      <aside class="right-sidebar">
+              <!-- AI SMART REPLIES -->
+
+        <div class="sidebar-section">
+
+          <div class="section-title">
+
+            <img
+              src={icon15.src}
+              alt=""
+            />
+
+            <span>
+              AI SMART REPLIES
+            </span>
+
+          </div>
+
+          <div class="smart-replies">
+
+            {
+              smartReplies.map((reply) => (
+
+                <button class="reply-card">
+                  {reply}
+                </button>
+
+              ))
+            }
+
+          </div>
+
+        </div>
+
+        <!-- MEETING REQUEST -->
+
+        <div class="sidebar-section meeting-section">
+
+          <div class="section-title">
+
+            <img
+              src={icon4.src}
+              alt=""
+            />
+
+            <span>
+              MEETING REQUEST
+            </span>
+
+          </div>
+
+          <div class="meeting-card">
+
+            <p class="meeting-label">
+              Jensen requested a sync
+            </p>
+
+            <div class="meeting-slot">
+
+              <div class="meeting-radio"></div>
+
+              <div>
+
+                <strong>
+                  Tomorrow, 9:00 AM
+                </strong>
+
+                <span>
+                  30 min • Virtual
+                </span>
+
+              </div>
+
+            </div>
+
+            <div class="meeting-slot">
+
+              <div class="meeting-radio"></div>
+
+              <div>
+
+                <strong>
+                  Tomorrow, 2:30 PM
+                </strong>
+
+                <span>
+                  30 min • Virtual
+                </span>
+
+              </div>
+
+            </div>
+
+            <button class="confirm-btn">
+              Confirm
+            </button>
+
+          </div>
+
+        </div>
+
+        <!-- EXECUTIVE PROFILE -->
+
+        <div class="sidebar-section">
+
+          <div class="section-title">
+
+            <img
+              src={icon12.src}
+              alt=""
+            />
+
+            <span>
+              EXECUTIVE PROFILE
+            </span>
+
+          </div>
+
+          <div class="executive-card">
+
+            <div class="executive-image">
+
+              <img
+                src={jensen.src}
+                alt=""
+              />
+
+            </div>
+
+            <h3>
+              Jensen Huang
+            </h3>
+
+            <p>
+              Founder & CEO, NVIDIA
+            </p>
+
+            <div class="executive-stats">
+
+              <div>
+
+                <span>
+                  INFLUENCE
+                </span>
+
+                <strong>
+                  98.4
+                </strong>
+
+              </div>
+
+              <div>
+
+                <span>
+                  CONNECTIONS
+                </span>
+
+                <strong>
+                  500+
+                </strong>
+
+              </div>
+
+            </div>
+
+            <div class="mutual-label">
+              MUTUAL CONNECTIONS
+            </div>
+
+            <div class="mutual-users">
+
+              <img src={gold1.src} alt="" />
+              <img src={gold2.src} alt="" />
+              <img src={gold3.src} alt="" />
+
+              <span>
+                +12
+              </span>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- SUGGESTED TO FOLLOW -->
+
+        <div class="sidebar-section">
+
+          <div class="section-title">
+
+            <img
+              src={icon17.src}
+              alt=""
+            />
+
+            <span>
+              SUGGESTED TO FOLLOW
+            </span>
+
+          </div>
+
+          <div class="follow-list">
+
+            <div class="follow-item">
+
+              <img
+                src={safra.src}
+                alt=""
+              />
+
+              <div class="follow-content">
+
+                <h5>
+                  Safra Catz
+                </h5>
+
+                <span>
+                  CEO, Oracle
+                </span>
+
+              </div>
+
+              <button class="connect-btn">
+                Connect
+              </button>
+
+            </div>
+
+            <div class="follow-item">
+
+              <img
+                src={arvind.src}
+                alt=""
+              />
+
+              <div class="follow-content">
+
+                <h5>
+                  Arvind Krishna
+                </h5>
+
+                <span>
+                  CEO, IBM
+                </span>
+
+              </div>
+
+              <button class="connect-btn">
+                Connect
+              </button>
+
+            </div>
+
+          </div>
+
+          <button class="view-opportunities">
+
+            View All Opportunities
+
+            <img
+              src={icon25.src}
+              alt=""
+            />
+
+          </button>
+
+        </div>
+
+      </aside>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer class="messaging-footer">
+
+      <div class="footer-left">
+
+        © 2024 Executive Intelligence.
+        All rights reserved.
+
+      </div>
+
+      <div class="footer-right">
+
+        <a href="#">
+          Legal
+        </a>
+
+        <a href="#">
+          Privacy Policy
+        </a>
+
+        <a href="#">
+          System Status
+        </a>
+
+        <a href="#">
+          Terms of Service
+        </a>
+
+      </div>
+
+    </footer>
+
+  </main>
+
+</div>
